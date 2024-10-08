@@ -33,7 +33,7 @@ The game will be designed for a gamepad.
 **UI:** (NEED TO DECIDE)
 
 ## PLAYER ABILITIES
-**General Moveset:**
-**Time Manipulation:**
+**General Moveset:** (NEED TO DECIDE)
+**Time Manipulation:** (NEED TO DECIDE)
 
 
