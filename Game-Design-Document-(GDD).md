@@ -7,7 +7,7 @@
 
 **Gameplay:** The player will have 2-3 permanent movement abilities to aid in traversal and exploration (TBA) and will temporarily be granted one of several time manipulation powers throughout the game (TBA), enabling new ways to interact with the world and access new places.
 
-The world will consist of roughly 12 small regions of 4 environment types, where players must gather [Collectible A] which are spent to unlock further regions. Each region has about 5 of [Collectible A], with most being out in the open (about 3/5), and the rest more hidden. One region from each environment type is available from the start, and unlocked regions can be explored in any order. Each region also has one [Collectible B]. Finding each [Collectible B] within a greater environment unlocks access to the Central Pillar for that environment, containing a Time Machine Part. The player must find all Time Machine Parts to beat the game.
+The game will consist of roughly 12 open levels across 4 regions, where players must gather [Collectible A] which are spent to unlock further levels. Each level has about 5 of [Collectible A], with most being out in the open (about 3/5), and the rest more hidden. One level from each environment type is available from the start, and unlocked levels can be explored in any order. Each level also has one central collectible [Collectible B]. Finding the [Collectible B] for each level within the world unlocks access to the Central Pillar for that environment, containing a Time Machine Part. The player must find all Time Machine Parts to beat the game.
 
 **Art:** Cozy and colourful. Cartoony character/environment designs with chunky polygons. Aim for 4 unique environment types, each with distinguishable, readable and consistent colour palette.
 
