@@ -1,4 +1,7 @@
 # OVERVIEW
+
+_A single-player, third-person, time manipulation game where you traverse a vibrant world at your own pace, using your time abilities to navigate and explore as you piece together your broken time machine._
+
 **Genre:** 3D Platformer, Cozy Exploration
 
 **Target audience:** Fans of cartoony 3D platformers, particularly those looking for engaging and varied player mechanics (Astro Bot proves there are lots of these, including many without a PS5!), fans of indie games with a ‘cozy’ aesthetic, people who may have been interested by time-based mechanics in games such as Quantum Break or TimeShift and were put off by the gritty tone.
