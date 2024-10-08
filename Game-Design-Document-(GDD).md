@@ -36,4 +36,7 @@ The game will be designed for a gamepad.
 **General Moveset:** (NEED TO DECIDE)
 **Time Manipulation:** (NEED TO DECIDE)
 
+## UI/UX
+(NEED TO DECIDE)
+
 
