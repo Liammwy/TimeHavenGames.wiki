@@ -12,3 +12,14 @@ The game will consist of roughly 12 small open levels across 4 regions, where pl
 **Art:** Cozy and colourful. Cartoony character/environment designs with chunky polygons. Aim for 4 unique environment types, each with distinguishable, readable and consistent colour palette.
 
 **Audio:** Laid-back music and sound effects to assist with cozy theme. Unique SFX required for each collectible type. SFX required for the player as they perform various key actions (e.g. jumping).
+
+
+# STRUCTURE
+**Collectible Types:**
+* [Collectible A]: Approx. 5 per level, each requiring completion of a small platforming section or otherwise hidden. These are spent to unlock new levels. Many will be easy to obtain, but each level will have a couple of harder ones for players seeking a challenge.
+* [Collectible B]: 1 per level. Collect this in each level within a world to access that world's World Pillar for the Time Machine Part.
+* Time Machine Part: 1 in each world's World Pillar. Collect all of these to reach the ending.
+
+**World Structure:**
+![Diagram of abstract world layout.](https://cdn.discordapp.com/attachments/1291378988828065885/1293214046144823357/GameMap.png?ex=67068eef&is=67053d6f&hm=d8132adf0b3ee560eb4054ef225a739c5284b699cd391de1b01d8697390ce0bc&)
+
