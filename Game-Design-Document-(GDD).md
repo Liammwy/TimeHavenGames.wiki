@@ -28,8 +28,9 @@ We encourage replayability by having more of [Collectible A] than required to un
 
 
 ## CONTROLS
-**In-Game:**
-**UI:**
+The game will be designed for a gamepad.
+**In-Game:** (NEED TO DECIDE)
+**UI:** (NEED TO DECIDE)
 
 ## PLAYER ABILITIES
 **General Moveset:**
