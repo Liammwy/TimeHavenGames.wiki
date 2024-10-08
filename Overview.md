@@ -9,8 +9,4 @@ The world will consist of roughly 12 small regions of 4 environment types, where
 
 Art: Cozy and colourful. Cartoony character/environment designs with chunky polygons. Aim for 4 unique environment types, each with distinguishable, readable and consistent colour palette.
 
-![Art Reference 1 - A Short Hike.](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1055540/ss_f2123fea859e299736a3e99d130238c784d53e75.1920x1080.jpg?t=1701219411)
-
-![Art Reference 2 - Penny's Big Breakaway.](https://store-images.s-microsoft.com/image/apps.43807.14232742681089278.7067404f-fb93-442a-9be0-a21ea7eed03d.528d1816-f958-427f-a6af-8c8950d43c19)
-
 Audio: Laid-back music and sound effects to assist with cozy theme. Unique SFX required for each collectible type. SFX required for the player as they perform various key actions (e.g. jumping).
