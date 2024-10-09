@@ -1,1 +1,1 @@
-![TeamRoles](https://github.com/user-attachments/assets/a42a2b31-ae63-4b13-9e76-2b1206875f7d)
+![TeamRoles](https://github.com/user-attachments/assets/e6c7fcf2-08c8-4144-9907-f56bb5148e4c)
