@@ -1,1 +1,1 @@
-Filler
+Before you use Unreal, please create a level for your own development testing. To do so, go to "File -> New Level -> Create New Level". Save it inside of the folder called "DevelopmentLevels" within the content tab.
