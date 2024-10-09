@@ -24,7 +24,7 @@ The game will consist of roughly 12 small open levels across 4 regions, where pl
 * Time Machine Part: 1 in each world's World Pillar. Collect all of these to reach the ending.
 
 **World Layout:**
-![GameMap](https://github.com/user-attachments/assets/d1ebf985-45b6-49a3-b423-b3a10871379f)
+![GameMap](https://github.com/user-attachments/assets/ac3cb89c-18bb-4a55-8c81-75a4832811a0)
 
 
 **Metagame:**
