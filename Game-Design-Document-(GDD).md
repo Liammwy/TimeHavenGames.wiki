@@ -24,7 +24,8 @@ The game will consist of roughly 12 small open levels across 4 regions, where pl
 * Time Machine Part: 1 in each world's World Pillar. Collect all of these to reach the ending.
 
 **World Layout:**
-![Diagram of abstract world layout.](https://cdn.discordapp.com/attachments/1291378988828065885/1293214046144823357/GameMap.png?ex=67068eef&is=67053d6f&hm=d8132adf0b3ee560eb4054ef225a739c5284b699cd391de1b01d8697390ce0bc&)
+![GameMap](https://github.com/user-attachments/assets/d1ebf985-45b6-49a3-b423-b3a10871379f)
+
 
 **Metagame:**
 We encourage replayability by having more of [Collectible A] than required to unlock every level, with some being harder to find for completionist appeal. The non-linearity also encourages replayability by allowing different playthroughs to follow different journeys through the game.
