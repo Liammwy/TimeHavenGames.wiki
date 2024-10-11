@@ -12,7 +12,7 @@ Harvey
 
 Jack - Looking into the adaptable camera movement and keeping in tabs with the slow mo mechanics with Harvey
 
-James -
+James - Basic prepre-alpha level work and looking into ways to use the current mechanics
 
 Joseph - Documentation, double jumping, player state system
 
