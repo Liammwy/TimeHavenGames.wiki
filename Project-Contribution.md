@@ -6,7 +6,7 @@ Ben
 
 Cam
 
-David
+David - Laid out the settings menu and got started on making them work.
 
 Harvey
 
