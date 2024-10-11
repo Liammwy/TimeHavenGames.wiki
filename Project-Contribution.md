@@ -1,4 +1,4 @@
-Arun
+Arun - Swapped UE5's Mannequin Model and added a Custom Model with new animations upon movement. Also Setup a temporary Dual Sense 4 Support for testing purposes. 
 
 Ash
 
