@@ -34,3 +34,6 @@ Unreal doesn't like Playstation controllers automatically. For development purpo
 - Expand the 'Axis Properties' list. If using PS4, tick the 'Gamepad Stick' property on indexes 0 to 3. If PS5, it's indexes 2 to 5. For the rest, untick the 'enabled' property.
 
 ![](https://media.discordapp.net/attachments/809894012135014412/1294323016473251890/image.png?ex=670a97be&is=6709463e&hm=ee62ca2c92b1cd6bcf72135e4a2500d9e5bd91594078fcb119b4e4f76b0ad075&=&format=webp&quality=lossless&width=447&height=440)
+
+**PS4 BUTTON GUIDE**
+![](https://media.discordapp.net/attachments/809894012135014412/1296175350048620664/UE5_ps4_button_guide.png?ex=671154dd&is=6710035d&hm=56f4a6d663d5e2cbcf91a7480724e364cdd44220514a3edf2d9fb4208049c20d&=&format=webp&quality=lossless)
