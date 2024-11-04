@@ -5,9 +5,9 @@
 
 **Source Control:** Github
 
-**Input:** Definitely gamepad, likely keyboard support.
+**Input:** Gamepad and0 Keyboard support.
 
-**Player Count:** 1
+**Player Count:** 1 (Single-Player)
 
 **Number of Saved Games:** (NEEDS DECIDING)
 
