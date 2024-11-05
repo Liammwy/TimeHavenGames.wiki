@@ -4,11 +4,11 @@
 
 _A single-player, third-person, time manipulation game where you traverse a vibrant world at your own pace, using your time abilities to navigate and explore as you piece together your broken time machine._
 
-**Genre:** 3D Platformer, Cozy Exploration
+**Genre:** 3D Platformer, Time Control, Collection
 
-**Target audience:** Fans of cartoony 3D platformers, particularly those looking for engaging and varied player mechanics (Astro Bot proves there are lots of these, including many without a PS5!), fans of indie games with a ‘cozy’ aesthetic, people who may have been interested by time-based mechanics in games such as Quantum Break or TimeShift and were put off by the gritty tone.
+**Target audience:** Fans of cartoony 3D platformers, particularly those looking for engaging and varied player mechanics (Astro Bot proves there are lots of these, including many without a PS5!), fans of indie games with a chill aesthetic, people who may have been interested by time-based mechanics in games such as Quantum Break or TimeShift and were put off by the gritty tone.
 
-**Setting:** Due to time machine hijinks, you are stranded in a world of different times and places spliced together. Aiming for 4 unique and distinct types of environments.
+**Setting:** Due to time machine hijinks, you are stranded in a world of different times and places spliced together. Aiming for 2 unique and distinct types of environments along with sub level sections in each of them. 
 
 **Gameplay:** The player will have 2-3 permanent movement abilities to aid in traversal and exploration (TBA) and will temporarily be granted one of several time manipulation powers throughout the game (TBA), enabling new ways to interact with the world and access new places.
 
