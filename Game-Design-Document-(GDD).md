@@ -71,7 +71,7 @@ The present plan is to offer the players to be able to use 2 major time control 
 
 "Time Slow" is the starting ability which allows the player to slow down world time as they traverse from point to point (Eg:- Using time slow while jumping onto one moving platform and reaching the other side safely).
 
-"Object Shift" would be the secondary ability that the player earns. This technique allows the user to revert an object's state to its past version (Eg:- Player uses this to revert a fallen tree back to its previous form so its upstanding for a short period of time).
+"Object State Shift" would be the secondary ability that the player earns. This technique allows the user to revert an object's state to its past version (Eg:- Player uses this to revert a fallen tree back to its previous form so its upstanding for a short period of time).
 
 
 
