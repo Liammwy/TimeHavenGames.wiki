@@ -12,7 +12,7 @@ _A single-player, third-person, time manipulation game where you traverse a vibr
 Fans of cartoony 3D platformers, particularly those looking for engaging and varied player mechanics (Astro Bot proves there are lots of these, including many without a PS5!), fans of indie games with a chill aesthetic, people who may have been interested by time-based mechanics in games such as Quantum Break or TimeShift and were put off by the gritty tone.
 
 **Setting:** 
-Due to time machine hijinks, you are stranded in a world of different times and places spliced together. Aiming for 2 unique and distinct types of environments along with sub level sections in each of them. 
+Due to time machine hijinks, you are stranded in a world of different times and places spliced together. Aiming for a single unique and distinct type of environment along with multiple sub level sections in them. 
 
 **Gameplay:** 
 The player will have 2-3 permanent movement abilities to aid in traversal and exploration (TBA) and will temporarily be granted one of several time manipulation powers throughout the game (TBA), enabling new ways to interact with the world and access new places.
