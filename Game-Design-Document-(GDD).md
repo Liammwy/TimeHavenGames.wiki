@@ -40,9 +40,10 @@ After the player successfully venture through both the hubs, they shall find the
 
 **Key Collectables:**
 
+
 ![Ice World Collectables](https://github.com/user-attachments/assets/1286fef5-1b81-4de9-9cee-a9cec34d90d4)
 
-## WORLD LAYOUT:**
+## WORLD LAYOUT
 
 
 ![Ice World Updated](https://github.com/user-attachments/assets/c8652468-a833-4e22-a2b1-732015aaa71d)
