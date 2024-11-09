@@ -26,6 +26,18 @@ Laid-back music and sound effects to assist with platformer type theme. Unique S
 # STRUCTURE
 The game will consist of 2 level within one themed world, (which is an Ice based environment). The following diagram down beneath is the "Ice World Layout" and shall illustrate through different sections within it.
 
+**Tutorial Section:** 
+This is initial part/zone where the player starts out and gets introduced to the game controls and mechanics. 
+
+**Mini-Hub 1:** 
+This section would be the first explorable part where the players can traverse through 2 sub-levels within here and find collectables to unlock entries into new areas in them. Time slow is the first ability given to the player so they utilise it wisely while platforming through the levels. They must complete the 2 sub-levels and collect the right collectables in order to proceed to the next Hub.
+
+**Mini-Hub 2:**
+Once the player finishes the first hub, they encounter a second hub where they unlock another time ability called "Object Shift". This will be used by the players in specific parts of the 2 sub levels within this Hub. 
+
+**Final Level/Hub:**
+After the player successfully venture through both the hubs, they shall find themselves in the Closing Level where they must combine both the powers they earned and bring them to use as they platform through the game's environmental obstacles. 
+
 **Key Collectables:**
 
 
@@ -33,7 +45,7 @@ Star: Represents a portal to a level.
 
 Diamond: Represents a time machine part that is locked away until all keys in that Mini-Hub are obtained by beating all levels.
 
-**World Layout:**
+## WORLD LAYOUT:**
 
 
 ![Ice world layout](https://github.com/user-attachments/assets/84afdeb7-c2b9-4358-85f4-4b2315b37d05)
@@ -50,8 +62,14 @@ The game will be designed for a gamepad.
 **UI:** (NEED TO DECIDE)
 
 ## PLAYER ABILITIES
-**General Moveset:** (NEED TO DECIDE)
-**Time Manipulation:** (NEED TO DECIDE)
+
+**General Moveset:** 
+Player mechanics consists of double jump, wall climbing, rope swinging, and performing a short hover while in mid-air. 
+
+**Time Manipulation abilities:**
+The present plan is to offer the players to be able to use 2 major time control techniques for them to use and unlock thru 2 level sections inside of the ice themed world. 
+
+
 
 ## UI/UX
 (NEED TO DECIDE)
