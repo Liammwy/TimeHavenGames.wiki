@@ -40,7 +40,6 @@ After the player successfully venture through both the hubs, they shall find the
 
 **Key Collectables:**
 
-
 Star: Represents a portal to a level.
 
 Diamond: Represents a time machine part that is locked away until all keys in that Mini-Hub are obtained by beating all levels.
