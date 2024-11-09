@@ -19,9 +19,12 @@ The player will have 2-3 permanent movement abilities to aid in traversal and ex
 
 The game will consist of 2 level within one themed world, (which is an Ice based environment). The following diagram down beneath is the "Ice World Layout" and shall illustrate through different sections within it.
 
-
 ![Ice world layout](https://github.com/user-attachments/assets/84afdeb7-c2b9-4358-85f4-4b2315b37d05)
 
+**Key Symbols:**
+Star Symbol: Represents a portal to a level.
+
+Diamond Symbol: Represents a time machine part that is locked away until all keys in that Mini-Hub are obtained by beating all levels.
 
 
 **Art:** 
