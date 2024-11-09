@@ -34,6 +34,8 @@ Star: Represents a portal to a level.
 Diamond: Represents a time machine part that is locked away until all keys in that Mini-Hub are obtained by beating all levels.
 
 **World Layout:**
+
+
 ![Ice world layout](https://github.com/user-attachments/assets/84afdeb7-c2b9-4358-85f4-4b2315b37d05)
 
 **Metagame:**
