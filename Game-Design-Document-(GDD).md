@@ -17,9 +17,14 @@ Due to time machine hijinks, you are stranded in a world of different times and 
 **Gameplay:** 
 The player will have 2-3 permanent movement abilities to aid in traversal and exploration (TBA) and will temporarily be granted one of several time manipulation powers throughout the game (TBA), enabling new ways to interact with the world and access new places.
 
-The game will consist of 2 level within one themed world, (which is an Ice based environment). The following diagram down beneath is the "Ice World Layout" and shall illustrate through different sections within it.
+**Art:** 
+Radiant and Colorful. Cartoony character/environment designs with chunky polygons. Aim for 2 unique environment types, each with distinguishable, readable and consistent color palette. 
 
-![Ice world layout](https://github.com/user-attachments/assets/84afdeb7-c2b9-4358-85f4-4b2315b37d05)
+**Audio:** 
+Laid-back music and sound effects to assist with platformer type theme. Unique SFX required for each collectible type. SFX required for the player as they perform various key actions (e.g. jumping).
+
+# STRUCTURE
+The game will consist of 2 level within one themed world, (which is an Ice based environment). The following diagram down beneath is the "Ice World Layout" and shall illustrate through different sections within it.
 
 **Key Collectables:**
 
@@ -28,23 +33,8 @@ Star: Represents a portal to a level.
 
 Diamond: Represents a time machine part that is locked away until all keys in that Mini-Hub are obtained by beating all levels.
 
-
-**Art:** 
-Radiant and Colorful. Cartoony character/environment designs with chunky polygons. Aim for 2 unique environment types, each with distinguishable, readable and consistent color palette. 
-
-**Audio:** 
-Laid-back music and sound effects to assist with platformer type theme. Unique SFX required for each collectible type. SFX required for the player as they perform various key actions (e.g. jumping).
-
-
-# STRUCTURE
-**Collectible Types:**
-* [Collectible A]: Approx. 5 per level, each requiring completion of a small platforming section or otherwise hidden. These are spent to unlock new levels. Many will be easy to obtain, but each level will have a couple of harder ones for players seeking a challenge.
-* [Collectible B]: 1 per level. Collect this in each level within a world to access that world's World Pillar for the Time Machine Part.
-* Time Machine Part: 1 in each world's World Pillar. Collect all of these to reach the ending.
-
 **World Layout:**
-![GameMap](https://github.com/user-attachments/assets/ac3cb89c-18bb-4a55-8c81-75a4832811a0)
-
+![Ice world layout](https://github.com/user-attachments/assets/84afdeb7-c2b9-4358-85f4-4b2315b37d05)
 
 **Metagame:**
 We encourage replayability by having more of [Collectible A] than required to unlock every level, with some being harder to find for completionist appeal. The non-linearity also encourages replayability by allowing different playthroughs to follow different journeys through the game.
