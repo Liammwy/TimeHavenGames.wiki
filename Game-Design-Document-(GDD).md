@@ -67,7 +67,11 @@ The game will be designed for a gamepad.
 Player mechanics consists of double jump, wall climbing, rope swinging, and performing a short hover while in mid-air. 
 
 **Time Manipulation abilities:**
-The present plan is to offer the players to be able to use 2 major time control techniques for them to use and unlock thru 2 level sections inside of the ice themed world. 
+The present plan is to offer the players to be able to use 2 major time control techniques for them to use and unlock through the level sections inside of the ice themed world. 
+
+"Time Slow" is the starting ability which allows the player to slow down world time as they traverse from point to point (Eg:- Using time slow while jumping onto one moving platform and reaching the other side safely).
+
+"Object Shift" would be the secondary ability that the player earns. This technique allows the user to revert an object's state to its past version (Eg:- Player uses this to revert a fallen tree back to its previous form so its upstanding for a short period of time).
 
 
 
