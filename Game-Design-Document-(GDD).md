@@ -24,7 +24,7 @@ Radiant and Colorful. Cartoony character/environment designs with chunky polygon
 Laid-back music and sound effects to assist with platformer type theme. Unique SFX required for each collectible type. SFX required for the player as they perform various key actions (e.g. jumping).
 
 # STRUCTURE
-The game will consist of 2 level within one themed world, (which is an Ice based environment). The following diagram down beneath is the "Ice World Layout" and shall illustrate through different sections within it.
+The game will consist of 2 hubs within one themed world, (which is an Ice based environment). The following diagram down beneath is the "Ice World Layout" and shall illustrate through different sections within it.
 
 **Tutorial Section:** 
 This is initial part/zone where the player starts out and gets introduced to the game controls and mechanics. 
