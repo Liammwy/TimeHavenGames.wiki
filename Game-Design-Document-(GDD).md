@@ -25,6 +25,7 @@ The game will consist of 2 level within one themed world, (which is an Ice based
 
 
 Star: Represents a portal to a level.
+
 Diamond: Represents a time machine part that is locked away until all keys in that Mini-Hub are obtained by beating all levels.
 
 
