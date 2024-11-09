@@ -5,7 +5,7 @@
 
 **Source Control:** Github
 
-**Input:** Gamepad and0 Keyboard support.
+**Input:** Gamepad and Keyboard support.
 
 **Player Count:** 1 (Single-Player)
 
