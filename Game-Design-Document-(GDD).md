@@ -39,7 +39,9 @@ Diamond: Represents a time machine part that is locked away until all keys in th
 ![Ice world layout](https://github.com/user-attachments/assets/84afdeb7-c2b9-4358-85f4-4b2315b37d05)
 
 **Metagame:**
-We encourage replayability by having more of [Collectible A] than required to unlock every level, with some being harder to find for completionist appeal. The non-linearity also encourages replayability by allowing different playthroughs to follow different journeys through the game.
+We encourage replayability by having players in pursuing certain achievements and trophies within certain level sections by completing various tasks challenges, and milestones. 
+
+There's a chance that players could miss a spot while traversing through a level, which now they can replay by finding those alternate routes and discover secret areas.
 
 
 ## CONTROLS
