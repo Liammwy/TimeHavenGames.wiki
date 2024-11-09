@@ -40,19 +40,19 @@ After the player successfully venture through both the hubs, they shall find the
 
 **Key Collectables:**
 
-Star: Represents a portal to a level.
-
-Diamond: Represents a time machine part that is locked away until all keys in that Mini-Hub are obtained by beating all levels.
+![Ice World Collectables](https://github.com/user-attachments/assets/1286fef5-1b81-4de9-9cee-a9cec34d90d4)
 
 ## WORLD LAYOUT:**
 
 
-![Ice world layout](https://github.com/user-attachments/assets/84afdeb7-c2b9-4358-85f4-4b2315b37d05)
+![Ice World Updated](https://github.com/user-attachments/assets/c8652468-a833-4e22-a2b1-732015aaa71d)
 
 **Metagame:**
-We encourage replayability by having players in pursuing certain achievements and trophies within certain level sections by completing various tasks challenges, and milestones. 
+We encourage the players in pursuing certain achievements and trophies within certain level sections by completing various tasks challenges, and milestones.
 
-There's a chance that players could miss a spot while traversing through a level, which now they can replay by finding those alternate routes and discover secret areas.
+There's a chance that players could miss a spot while traversing through a level, which now they can replay by finding those alternate routes and discover secret areas. The Rune collectibles in each level encourage replayability by offering a reward for completionists. Collecting all the Runes in a level will give a superficial reward (to be determined, likely an achievement), giving players a reason to return to levels and explore them fully.
+
+In a bigger project, this could culminate in an alternative ending (e.g. how Crash 2 handles the Gems)
 
 
 ## CONTROLS
