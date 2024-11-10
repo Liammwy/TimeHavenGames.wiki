@@ -38,15 +38,16 @@ Once the player finishes the first hub, they encounter a second hub where they u
 **Final Level/Hub:**
 After the player successfully venture through both the hubs, they shall find themselves in the Closing Level where they must combine both the powers they earned and bring them to use as they platform through the game's environmental obstacles. 
 
+**World Layout:**
+
+
+![Ice World Updated](https://github.com/user-attachments/assets/c8652468-a833-4e22-a2b1-732015aaa71d)
+
 **Key Collectables:**
 
 
 ![Ice World Collectables](https://github.com/user-attachments/assets/1286fef5-1b81-4de9-9cee-a9cec34d90d4)
 
-**World Layout:**
-
-
-![Ice World Updated](https://github.com/user-attachments/assets/c8652468-a833-4e22-a2b1-732015aaa71d)
 
 **Metagame:**
 We encourage the players in pursuing certain achievements and trophies within certain level sections by completing various tasks challenges, and milestones.
