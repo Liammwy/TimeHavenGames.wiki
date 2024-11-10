@@ -58,9 +58,8 @@ In a bigger project, this could culminate in an alternative ending (e.g. how Cra
 
 
 ## CONTROLS
-The game will be designed for a gamepad.
-**In-Game:** (NEED TO DECIDE)
-**UI:** (NEED TO DECIDE)
+The game will be designed for a gamepad and keyboard.
+
 
 ## PLAYER ABILITIES
 
