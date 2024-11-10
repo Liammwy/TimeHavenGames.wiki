@@ -15,7 +15,10 @@ Fans of cartoony 3D platformers, particularly those looking for engaging and var
 Due to time machine hijinks, you are stranded in a world of different times and places spliced together. Aiming for a single unique and distinct type of environment along with multiple sub level sections in them. 
 
 **Gameplay:** 
-The player will have 2-3 permanent movement abilities to aid in traversal and exploration (TBA) and will temporarily be granted one of several time manipulation powers throughout the game (TBA), enabling new ways to interact with the world and access new places. The minimalistic and abstract nature of low poly art allows us to produce unique and stylized visual designs for both player character and world environment.
+The player will have 2-3 permanent movement abilities to aid in traversal and exploration (TBA) and will temporarily be granted one of several time manipulation powers throughout the game (TBA), enabling new ways to interact with the world and access new places. 
+
+**Art:** 
+Radiant and Colorful. Cartoony character/environment designs with chunky polygons. Aim for 2 unique environment types, each with distinguishable, readable and consistent color palette. The minimalistic and abstract nature of low poly art allows us to produce unique and stylized visual designs for both player character and world environment.
 
 
 ![Player Model](https://github.com/user-attachments/assets/0c1893b9-0868-48d4-aa1e-f731fe73bf6f)
@@ -23,10 +26,6 @@ The player will have 2-3 permanent movement abilities to aid in traversal and ex
 
 ![Ice environment models](https://github.com/user-attachments/assets/8f2f80d8-ff23-4aa1-b5fe-d5c531db7ce5)
 
-
-
-**Art:** 
-Radiant and Colorful. Cartoony character/environment designs with chunky polygons. Aim for 2 unique environment types, each with distinguishable, readable and consistent color palette. 
 
 **Audio:** 
 Laid-back music and sound effects to assist with platformer type theme. Unique SFX required for each collectible type. SFX required for the player as they perform various key actions (e.g. jumping).
