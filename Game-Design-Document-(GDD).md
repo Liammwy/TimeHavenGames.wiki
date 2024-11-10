@@ -65,7 +65,7 @@ In a bigger project, this could culminate in an alternative ending (e.g. how Cra
 
 
 ## CONTROLS
-The game will be designed for a gamepad and keyboard.
+The game will be designed for gamepad and keyboard. As a 3D platformer, it shall offer players with fluid movement system and allowing them to perform maneuvers seamlessly.
 
 
 ## PLAYER ABILITIES
