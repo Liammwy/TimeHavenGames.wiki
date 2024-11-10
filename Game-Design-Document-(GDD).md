@@ -83,6 +83,16 @@ The present plan is to offer the players to be able to use 2 major time control 
 
 
 ## UI/UX
-(NEED TO DECIDE)
+As our game goes through different phases of progress, we have created some UI concept art images that we will work upon to make sure that its easy and simple for the player to visually see while the play the game. Below are some pictures that indicates our idea with bringing out an intuitive UI design to our game. 
+
+
+![Rune Collectable UI](https://github.com/user-attachments/assets/4d147f1e-e41d-48ef-9688-e46ca1f41c53)
+
+
+![Time Slow UI Concept Art](https://github.com/user-attachments/assets/8ec1393e-41fa-4e01-aac5-e3d176269bd8)
+
+
+![Equiped Ability displayed in a Watch UI](https://github.com/user-attachments/assets/9d63979d-ffd5-435e-9470-5d28775fc365)
+
 
 
