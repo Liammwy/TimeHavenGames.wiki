@@ -14,7 +14,18 @@
 **Key Design Principles:** (TO BE WRITTEN)
 
 # CODING STANDARDS
-(TO BE WRITTEN)
+When working with Unreal Engine's Blueprint Logic, following coding standards helps maintain clarity, consistency and ease of collaboration. During our development stages, we have organized and structured the blueprints in a way that its readable and understandable for anyone who views it. Here are some of the coding practices that are followed here to keep things professional:
+
+1) Usage of Clear/Descriptive Names: Naming the variables, nodes and functions clearly to reflect their purpose. For example, use _PlayerHealth_ instead of _HP_. 
+
+2) Consistent Layout: Keeping your nodes aligned for better readability. Having consistent spacing and alignment helps in quickly understanding the flow of logic. 
+
+3) Modular Design: Creating Custom events and functions for certain repetitive tasks, that keeps our main graph clean and concise. We strive to divide complex logic into smaller reusable components, essentially allowing to manage and debug our blueprints.
+
+4) Documentation: Keeping track of blueprints with the help of comments and descriptions is very important for a team project. Maintaining external documents for advanced systems with the required explanations is also something that we strive to setup.
+
+By following these primary standards, our goal is to produce a game that includes the appropriate description, comprehensive documentation, and well-commented Blueprint logic. This ensures that our development process remains clear and accessible, not only for our current team but also for any future collaborators. 
+
 
 # LEVEL SCENES
 (TO BE WRITTEN)
