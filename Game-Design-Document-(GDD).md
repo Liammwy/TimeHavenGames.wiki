@@ -2,7 +2,7 @@
 
 # OVERVIEW
 
-_A single-player, third-person, time manipulation game where you traverse a vibrant world at your own pace, using your time abilities to navigate and explore as you piece together your broken time machine._
+_A single-player, third-person, time manipulation platformer game where you traverse a vibrant world at your own pace, using your time abilities to navigate and explore as you piece together your broken time machine._
 
 **Genre:** 
 
