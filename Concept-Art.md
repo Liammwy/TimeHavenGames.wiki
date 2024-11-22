@@ -11,7 +11,7 @@ Here are some of the level pictures from nostalgic game titles:
 ![Concept art Croc-1](https://github.com/user-attachments/assets/395624fb-bd8e-4b38-b125-36c5268b5789)
 
 
-The area overlook from Spyro: Reignited Trilogy's Crystal Glacier level showcases a vibrant, snowy environment with fantasy-like structures, including spiked icy bridges and bone-like remains. The warm tones of the sky create a vivid contrast against the icy terrain, essentially emphasizing some magical and whimsical nature. Their level leans more into bright visuals, with cartoonish charm to them. The environment from Croc: Legend of the Gobbos displays snowy landscapes and icy platforms and their aesthetics are more minimalistic due to their low poly look/ early generation graphics. 
+The area overlook from _Spyro: Reignited Trilogy's Crystal Glacier level_ showcases a vibrant, snowy environment with fantasy-like structures, including spiked icy bridges and bone-like remains. The warm tones of the sky create a vivid contrast against the icy terrain, essentially emphasizing some magical and whimsical nature. Their level leans more into bright visuals, with cartoonish charm to them. The environment from _Croc: Legend of the Gobbos_ displays snowy landscapes and icy platforms and their aesthetics are more minimalistic due to their low poly look/ early generation graphics. 
 
 As we refine our concept art, our goal is to merge the nostalgic simplicity of Croc with the rich and colorful visual of Spyro. Therefore, with this blend our game will offer distinct style that appeals to long-time platformer fans and invites new players to explore and engage with our appealing game world.
 
