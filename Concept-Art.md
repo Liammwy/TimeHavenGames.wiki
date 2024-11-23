@@ -10,8 +10,8 @@ Here are some of the level pictures from nostalgic game titles:
 
 ![Concept art Croc-1](https://github.com/user-attachments/assets/395624fb-bd8e-4b38-b125-36c5268b5789)
 
-![Concept Art Crash](https://cdn.discordapp.com/attachments/809894012135014412/1309537708326260746/image.png?ex=6741f187&is=6740a007&hm=a03afb9da49c2cabe5c28156e3bece408db6b47badf38447200721280c857ab2&)
 
+![Concept Art Crash Bandicoot2-1](https://github.com/user-attachments/assets/0149ae81-281d-4ad1-aba9-31f93dcc15f8)
 
 The area overlook from _Spyro: Reignited Trilogy's Crystal Glacier level_ showcases a vibrant, snowy environment with fantasy-like structures, including spiked icy bridges and bone-like remains. The warm tones of the sky create a vivid contrast against the icy terrain, essentially emphasizing some magical and whimsical nature. Their level leans more into bright visuals, with cartoonish charm to them. The environments from _Croc: Legend of the Gobbos_ and _Crash Bandicoot 2_ display snowy landscapes and icy platforms and their aesthetics are more minimalistic due to their low poly look/ early generation graphics. The deep colours of the walls, while not realistic, provide clear distinction against the white and light blue of the walkable snow/ice areas.
 
