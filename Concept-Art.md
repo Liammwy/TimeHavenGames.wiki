@@ -23,6 +23,8 @@ Our team has managed to whip up some concept visual look to provide a overview o
 ![Concept pic -1](https://github.com/user-attachments/assets/40d3e38f-3642-4de8-ab98-10dffbf08bf2)
 
 
-![Concept pic -2](https://github.com/user-attachments/assets/4899ca8a-4f41-4535-ba20-1a239459a5f9)
+![Concept pic -2](https://github.com/user-attachments/assets/a338ac8e-6b0d-4e1e-b993-5f32276cd2dd)
+
+
 
 
