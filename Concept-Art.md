@@ -17,4 +17,12 @@ The area overlook from _Spyro: Reignited Trilogy's Crystal Glacier level_ showca
 
 As we refine our concept art, our goal is to merge the nostalgic simplicity of Croc with the rich and colorful visual of Spyro. Therefore, with this blend our game will offer distinct style that appeals to long-time platformer fans and invites new players to explore and engage with our appealing game world.
 
+Our team has managed to whip up some concept visual look to provide a overview of how are levels would potential appear by Beta/Gold stage:
+
+
+![Concept pic -1](https://github.com/user-attachments/assets/40d3e38f-3642-4de8-ab98-10dffbf08bf2)
+
+
+![Concept pic -2](https://github.com/user-attachments/assets/4899ca8a-4f41-4535-ba20-1a239459a5f9)
+
 
