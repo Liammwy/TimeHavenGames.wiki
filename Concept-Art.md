@@ -20,11 +20,10 @@ As we refine our concept art, our goal is to merge the nostalgic simplicity of C
 Our team has managed to whip up some concept visual look to provide a overview of how are levels would potential appear by Beta/Gold stage:
 
 
-![Concept pic -1](https://github.com/user-attachments/assets/40d3e38f-3642-4de8-ab98-10dffbf08bf2)
 
-
-![Concept pic -2](https://github.com/user-attachments/assets/a338ac8e-6b0d-4e1e-b993-5f32276cd2dd)
+![Concept pic - 3](https://github.com/user-attachments/assets/9b0ff38b-c714-4033-b06c-e41fd3ed4360)
 
 
 
+![Concept pic - 4](https://github.com/user-attachments/assets/30e36281-a546-47af-8c6e-a3edaaaafba7)
 
