@@ -2,11 +2,11 @@
 
 # OVERVIEW
 
-_A single-player, third-person, time manipulation platformer game where you traverse a vibrant world at your own pace, using your time abilities to navigate and explore as you piece together your broken time machine._
+_A single-player, third-person action-platformer where you traverse a vibrant snow world, using various powers gained from snowmen's scarves to aid in traversal and exploration as you try and find your way home._
 
 **Genre:** 
 
-3D Platformer, Time Control, Collection
+3D Action-Platformer, Collectathon
 
 **Target audience:** 
 Fans of cartoony 3D platformers, particularly those looking for engaging and varied player mechanics (Astro Bot proves there are lots of these, including many without a PS5!), fans of indie games with a chill aesthetic, people who may have been interested by time-based mechanics in games such as Quantum Break or TimeShift and were put off by the gritty tone.
@@ -64,25 +64,33 @@ There's a chance that players could miss a spot while traversing through a level
 In a bigger project, this could culminate in an alternative ending (e.g. how Crash 2 handles the Gems)
 
 
-## CONTROLS
+# GAMEPLAY
+##DESIGN PILLARS
+* Exploration within linear levels: Each level has a general linear path, but will have branching paths within that in addition to secret rooms and collectibles.
+* Completionism: Levels will be fairly straightforward to just get to the end, and the true challenge comes from finding all the hidden Runes and Hats levels contain. As the saying goes, 'Easy to beat, hard to complete'.
+* Scarf Abilities: Each level will contain snowmen throughout whose scarves the player can wear, with each scarf corresponding to one ability. More on this below. Tying into previous pillars, a big part of secret finding and completionism will come from experimenting with taking different scarf powers to different parts of the level. Each level should focus on one specific scarf power, though not exclusively use that one scarf.
+* Tone: The game will generally evoke a sense of atmosphere and relaxed wonder through pleasant, mystical scenery and music. There will be funny background scenes involving snowmen (and snow penguins?) to prevent things from becoming too drab.
+
+##CONTROLS
 The game will be designed for gamepad and keyboard. As a 3D platformer, it shall offer players with fluid movement system and allowing them to perform maneuvers seamlessly.
 
-
-## PLAYER ABILITIES
+##ABILITIES
 
 **General Moveset:** 
-Player mechanics consists of double jump, wall climbing, rope swinging, and performing a short hover while in mid-air. 
+The player's default moveset consists of a double jump and a temporary hover in mid-air.
 
-**Time Manipulation abilities:**
-The present plan is to offer the players to be able to use 2 major time control techniques for them to use and unlock through the level sections inside of the ice themed world. 
+**Scarf Powers**
+Throughout the game are many snowmen, wearing special scarves that the player can pick up to gain access to an ability for as long as that scarf is worn. This will place the currently worn scarf (if there is one) on the snowman.
 
-"Time Slow" is the starting ability which allows the player to slow down world time as they traverse from point to point (Eg:- Using time slow while jumping onto one moving platform and reaching the other side safely).
+SCARF POWERS LIST:
+* Super Jump: Jump substantially higher than the default jump. This added jumping power can be used to break objects and hit buttons above the player.
+* Time Slow: Put the entire world except the player in slow motion. This will allow the player to interact with objects in different ways (e.g. jumping on bombs that would otherwise explode, to use them as platforms)
+* Flame Breath: Player gets the power to breathe fire, allowing them to destroy certain objects and ignite torches to trigger events.
+* Burrowing: Player can dig underground, which can be used to get under low gaps, dig up collectibles, and dig up walls.
+* Gravity Flip: Player can invert gravity and run along ceilings.
 
-"Object State Shift" would be the secondary ability that the player earns. This technique allows the user to revert an object's state to its past version (Eg:- Player uses this to revert a fallen tree back to its previous form so its upstanding for a short period of time).
 
-
-
-## UI/UX
+# UI/UX
 As our game goes through different phases of progress, we have created some UI concept art images that we will work upon to make sure that its easy and simple for the player to visually see while the play the game. Below are some pictures that indicates our idea with bringing out an intuitive UI design to our game. 
 
 
