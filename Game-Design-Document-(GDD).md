@@ -65,16 +65,16 @@ In a bigger project, this could culminate in an alternative ending (e.g. how Cra
 
 
 # GAMEPLAY
-##DESIGN PILLARS
+## DESIGN PILLARS
 * Exploration within linear levels: Each level has a general linear path, but will have branching paths within that in addition to secret rooms and collectibles.
 * Completionism: Levels will be fairly straightforward to just get to the end, and the true challenge comes from finding all the hidden Runes and Hats levels contain. As the saying goes, 'Easy to beat, hard to complete'.
 * Scarf Abilities: Each level will contain snowmen throughout whose scarves the player can wear, with each scarf corresponding to one ability. More on this below. Tying into previous pillars, a big part of secret finding and completionism will come from experimenting with taking different scarf powers to different parts of the level. Each level should focus on one specific scarf power, though not exclusively use that one scarf.
 * Tone: The game will generally evoke a sense of atmosphere and relaxed wonder through pleasant, mystical scenery and music. There will be funny background scenes involving snowmen (and snow penguins?) to prevent things from becoming too drab.
 
-##CONTROLS
+## CONTROLS
 The game will be designed for gamepad and keyboard. As a 3D platformer, it shall offer players with fluid movement system and allowing them to perform maneuvers seamlessly.
 
-##ABILITIES
+## ABILITIES
 
 **General Moveset:** 
 The player's default moveset consists of a double jump and a temporary hover in mid-air.
