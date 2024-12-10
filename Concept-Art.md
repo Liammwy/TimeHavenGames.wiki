@@ -27,3 +27,19 @@ Our team has managed to whip up some concept visual look to provide a overview o
 
 ![Concept pic - 4](https://github.com/user-attachments/assets/30e36281-a546-47af-8c6e-a3edaaaafba7)
 
+# Post Alpha Concept Art
+
+In response to our alpha play test feedback, we have made significant deviations to enhance the player experience. One of the most notable changes is the introduction of a playable snowman cosmetic. Players will be able to transform into a snowman upon interacting with a snowman mannequin. This feature not only adds a fun and engaging element to the game but also introduces a strategic layer through the use of scarf colors. Each scarf color signifies a different ability that the player can utilize. For instance, the red scarf equipped with the snowman look could grant players the ability to slow down time. The accompanying images demonstrate our team's collaborative decision-making process in integrating the scarf and snowman cosmetic into our game, highlighting it as a unique selling point (USP).
+
+
+![Snowman-1](https://github.com/user-attachments/assets/d3109760-b4a6-47d4-9bdc-8771ff638582)
+
+
+
+![Snowman-3](https://github.com/user-attachments/assets/f702654f-e199-448b-b981-92af7bb6ab19)
+
+
+
+![Snowman-4](https://github.com/user-attachments/assets/7ea91023-ed50-4d0a-8a52-e2b3853dd769)
+
+
