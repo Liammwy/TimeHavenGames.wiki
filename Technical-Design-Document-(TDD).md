@@ -26,6 +26,10 @@ When working with Unreal Engine's Blueprint Logic, following coding standards he
 
 By following these primary standards, our goal is to produce a game that includes the appropriate description, comprehensive documentation, and well-commented Blueprint logic. This ensures that our development process remains clear and accessible, not only for our current team but also for any future collaborators. 
 
+## EVENT DISPATCHERS
+Event Dispatchers are an efficient way for one object to send a signal to many other objects at once, without requiring the signal sending object to explicitly know each object it is communicating to.
+
+[This short video explains how they work in UE5.](https://youtu.be/5GYsTTcGGJo)
 
 # LEVEL SCENES
 (TO BE WRITTEN)
