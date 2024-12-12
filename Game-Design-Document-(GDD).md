@@ -105,4 +105,6 @@ As our game goes through different phases of progress, we have created some UI c
 
 # Camera
 
-The camera positioning in out is positioned so you can clearly see below the player character for the purpose of during jumping and falling you can see what is beneath them.
+** Camera transition **
+
+The Camera will transition to a separate location which shows a side on profile of the player in certain areas of levels.
