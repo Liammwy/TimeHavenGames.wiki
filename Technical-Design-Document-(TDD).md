@@ -88,5 +88,7 @@ Unreal has a plugin that allows us to use FMOD's audio directly within the engin
 # STEAM INTEGRATION
 (If we're aiming for a Steam release? NEEDS DECIDING)
 
+# Camera
 
+The camera positioning in out is positioned so you can clearly see below the player character for the purpose of during jumping and falling you can see what is beneath them. We have added a occlusion effect on the models in the game so the camera can see the player at all times. There is a function which resets the position of the camera position behind the player character.
 
