@@ -116,3 +116,6 @@ The materials used in the project are predominantly from the meshes that were de
 
 There is an ambient occlusion effect that works by  when the camera is within a certain distance of an object which has an attached affect can see through this material. It means that when the player moves in front of a rock for example the camera can see through this showing the player character.
 
+**Material Physics**
+
+There are materials which have altered physics either through blueprints or through a "Physics Material". This allows the changing of friction levels when you are moving or stationary as well as the restitution - how bouncy the surface is.
