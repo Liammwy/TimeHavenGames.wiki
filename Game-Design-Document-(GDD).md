@@ -105,6 +105,13 @@ As our game goes through different phases of progress, we have created some UI c
 
 # Camera
 
-** Camera transition **
+**Camera transition**
 
-The Camera will transition to a separate location which shows a side on profile of the player in certain areas of levels.
+
+# Materials
+
+**Material Occlusion**
+
+The materials used in the project are predominantly from the meshes that were designed and textured inside of Blender. There is an ambient occlusion effect that works by  when the camera is within a certain distance of an object which has an attached affect can see through this material. It means that when the player moves in front of a rock for example the camera can see through this showing the player character.
+
+The 
