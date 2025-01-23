@@ -57,6 +57,7 @@ After the player successfully venture through both the hubs, they shall find the
 
 
 **Metagame:**
+
 We encourage the players to pursue certain level sections/challenges by providing rewards.
 
 There's a chance that players could miss a spot while traversing through a level, which now they can replay by finding those alternate routes and discover secret areas. Collecting all the Rune collectibles in a level encourage replayability by offering a cosmetic reward that can be worn at any time. Collecting all hats is an endgame goal, giving players a reason to return to levels and explore them fully.
