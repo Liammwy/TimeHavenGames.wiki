@@ -57,9 +57,9 @@ After the player successfully venture through both the hubs, they shall find the
 
 
 **Metagame:**
-We encourage the players in pursuing certain achievements and trophies within certain level sections by completing various tasks challenges, and milestones.
+We encourage the players to pursue certain level sections/challenges by providing rewards.
 
-There's a chance that players could miss a spot while traversing through a level, which now they can replay by finding those alternate routes and discover secret areas. The Rune collectibles in each level encourage replayability by offering a reward for completionists. Collecting all the Runes in a level will give a superficial reward (to be determined, likely an achievement), giving players a reason to return to levels and explore them fully.
+There's a chance that players could miss a spot while traversing through a level, which now they can replay by finding those alternate routes and discover secret areas. Collecting all the Rune collectibles in a level encourage replayability by offering a cosmetic reward that can be worn at any time. Collecting all hats is an endgame goal, giving players a reason to return to levels and explore them fully.
 
 In a bigger project, this could culminate in an alternative ending (e.g. how Crash 2 handles the Gems)
 
@@ -72,7 +72,7 @@ In a bigger project, this could culminate in an alternative ending (e.g. how Cra
 * Tone: The game will generally evoke a sense of atmosphere and relaxed wonder through pleasant, mystical scenery and music. There will be funny background scenes involving snowmen (and snow penguins?) to prevent things from becoming too drab.
 
 ## CONTROLS
-The game will be designed for gamepad and keyboard. As a 3D platformer, it shall offer players with fluid movement system and allowing them to perform maneuvers seamlessly.
+The game will be designed for gamepad. As a 3D platformer, it will provide the player with smooth feeling repeatable jumps as well as responsive jump handling.
 
 ## ABILITIES
 
@@ -80,14 +80,13 @@ The game will be designed for gamepad and keyboard. As a 3D platformer, it shall
 The player's default moveset consists of a double jump and a temporary hover in mid-air.
 
 **Scarf Powers**
-Throughout the game are many snowmen, wearing special scarves that the player can pick up to gain access to an ability for as long as that scarf is worn. This will place the currently worn scarf (if there is one) on the snowman.
+Throughout the game are many snowmen, snowmen can be found wearing special scarves that the player can pick-up to gain access to an ability for as long as that scarf is worn. This will place the currently worn scarf (if there is one) on the snowman.
 
 SCARF POWERS LIST:
 * Super Jump: Jump substantially higher than the default jump. This added jumping power can be used to break objects and hit buttons above the player.
-* Time Slow: Put the entire world except the player in slow motion. This will allow the player to interact with objects in different ways (e.g. jumping on bombs that would otherwise explode, to use them as platforms)
-* Flame Breath: Player gets the power to breathe fire, allowing them to destroy certain objects and ignite torches to trigger events.
+* Time Slow: Put the entire world except the player in slow motion whilst the player is moving. This will allow the player to interact with objects in different ways (e.g. jumping on bombs that would otherwise explode, to use them as platforms)
+* Fire Breath: Player gets the power to breathe fire, allowing them to destroy certain objects and ignite torches to trigger events.
 * Burrowing: Player can dig underground, which can be used to get under low gaps, dig up collectibles, and dig up walls.
-* Gravity Flip: Player can invert gravity and run along ceilings.
 
 
 # UI/UX
