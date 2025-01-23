@@ -90,5 +90,14 @@ Unreal has a plugin that allows us to use FMOD's audio directly within the engin
 
 # Camera
 
-The camera positioning in out is positioned so you can clearly see below the player character for the purpose of during jumping and falling you can see what is beneath them. We have added a occlusion effect on the models in the game so the camera can see the player at all times. There is a function which resets the position of the camera position behind the player character.
+WIP
 
+The new camera system operates by moving along a spline. The spline is simply the path that it follows it moves around. It will be fixed on the location of the player character whilst also maintaining a movement lag making the camera act in a move cinematic way. 
+
+To set up this new camera system you need to 
+
+1) Drag it into the space you want it to operate in.
+
+2) Move the "Camera Track" within BP_CameraTrack to where you want the camera to move along in respect to the players path along the level.
+
+3) 
