@@ -98,6 +98,10 @@ To set up this new camera system you need to
 
 1) Drag it into the space you want it to operate in.
 
-2) Move the "Camera Track" within BP_CameraTrack to where you want the camera to move along in respect to the players path along the level.
+2) Set the "Path" to where the player will roughly be walking
 
-3) 
+3) Move the "Camera Track" within BP_CameraTrack to where you want the camera to move along in respect to the "path" along the level.
+
+4) Move the tigger volumes to where you want to start the new camera system and where you want it to end.
+
+5) DO NOT SET AS MAIN CAMERA - the trigger volumes do that for you.
