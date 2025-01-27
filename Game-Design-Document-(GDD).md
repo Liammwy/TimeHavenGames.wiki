@@ -18,10 +18,12 @@ Due to time machine hijinks, you are stranded in a world of different times and 
 The player will have 2-3 permanent movement abilities to aid in traversal and exploration (TBA) and will temporarily be granted one of several time manipulation powers throughout the game (TBA), enabling new ways to interact with the world and access new places. 
 
 **Art:** 
-Radiant and Colorful. Cartoony character/environment designs with chunky polygons. Aim for 2 unique environment types, each with distinguishable, readable and consistent color palette. The minimalistic and abstract nature of low poly art allows us to produce unique and stylized visual designs for both player character and world environment.
+Radiant and Colorful. Cartoony character/environment designs with chunky polygons. The minimalistic and abstract nature of low poly art allows us to produce unique and stylized visual designs for both player character and world environment. Should be snowy in theme.
 
 
 ![Player Model](https://github.com/user-attachments/assets/0c1893b9-0868-48d4-aa1e-f731fe73bf6f)
+
+<img src="https://github.com/user-attachments/assets/0c1893b9-0868-48d4-aa1e-f731fe73bf6f" width="48">
 
 
 ![Ice environment models](https://github.com/user-attachments/assets/8f2f80d8-ff23-4aa1-b5fe-d5c531db7ce5)
