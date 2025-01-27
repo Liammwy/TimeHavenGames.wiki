@@ -31,6 +31,7 @@ General
 <img src="https://github.com/user-attachments/assets/a38698c5-2d62-4387-8a8b-c6f7ab5683f0" width="500">
 
 
+
 **Audio:** 
 Laid-back music and sound effects to assist with platformer type theme. Unique SFX required for each collectible type. SFX required for the player as they perform various key actions (e.g. jumping).
 
