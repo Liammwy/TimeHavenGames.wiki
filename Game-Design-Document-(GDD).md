@@ -23,7 +23,7 @@ Radiant and Colorful. Cartoony character/environment designs with chunky polygon
 
 ![Player Model](https://github.com/user-attachments/assets/0c1893b9-0868-48d4-aa1e-f731fe73bf6f)
 
-<img src="https://github.com/user-attachments/assets/0c1893b9-0868-48d4-aa1e-f731fe73bf6f" width="48">
+<img src="https://github.com/user-attachments/assets/0c1893b9-0868-48d4-aa1e-f731fe73bf6f" width="120">
 
 
 ![Ice environment models](https://github.com/user-attachments/assets/8f2f80d8-ff23-4aa1-b5fe-d5c531db7ce5)
