@@ -20,13 +20,11 @@ The player will have 2-3 permanent movement abilities to aid in traversal and ex
 **Art:** 
 Radiant and Colourful. Cartoony, as well as soft, character/environment designs with chunky polygons. The minimalistic and abstract nature of low poly art allows us to produce unique and stylized visual designs for both player character and world environment. Should be snowy in theme.
 
+
 Player
 
-<img src="https://github.com/user-attachments/assets/0c1893b9-0868-48d4-aa1e-f731fe73bf6f" width="180">
+<img src="https://github.com/user-attachments/assets/08eb519a-ce7c-4b72-ba5b-f6400f0c10f9" width="400">
 
-Snowman
-
-<img src="https://github.com/user-attachments/assets/d27c86d0-3a13-40bb-9c28-a2d2688ed6a1" width="180">
 
 General
 
