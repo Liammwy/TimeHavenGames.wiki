@@ -83,7 +83,9 @@ Unreal has a plugin that allows us to use FMOD's audio directly within the engin
 (TO BE WRITTEN)
 
 # SAVE DATA
-(TO BE WRITTEN)
+Use of Structs where possible to ensure consistency of information being passed, along with efficiency of such data (reducing duplicates). The BP_Global_GameInstance will be the only game instance used, and as such will be called via event dispatchers and custom functions.
+Save Profiles will be created to integrate with the menu structure, allowing for external save data to be created using the GameInstance struct data. 
+If time allows, an autosave feature complete with Autosave Icon, may be created if time permits.
 
 # STEAM INTEGRATION
 (If we're aiming for a Steam release? NEEDS DECIDING)
