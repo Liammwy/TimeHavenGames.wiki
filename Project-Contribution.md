@@ -1,6 +1,6 @@
 Arun - Swapped UE5's Mannequin Model and added a Custom Player Model with new animations upon movement. Also Setup a temporary Dual Sense 4 Support for testing purposes. 
 
-Ash -
+Ash - Some elemental development, Save/Load System development, Level Development (Time Slow)
 
 Ben -
 
