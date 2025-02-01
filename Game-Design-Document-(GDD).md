@@ -34,6 +34,9 @@ General
 
 **Audio:** 
 Laid-back music and sound effects to assist with platformer type theme. Unique SFX required for each collectible type. SFX required for the player as they perform various key actions (e.g. jumping).
+**Save / Load System**
+Using structs to organise and contain the variables and states of the character (one for game run and another for overall statistics), we are able to utilise the GameInstance Blueprint to ensure consistency across game levels. The save/load game feature will also be implemented with 3 profile slots, that the player can choose from in order to facilitate long term saving requests allowing the player to leave and return to their game. 
+A secondary feature that has arrisen during the development phase of this system, is the ability to manipulate the 'return' point for the player when returning to the hub world, along with their rotation. this would give a more natural feel to the loaded level begining at a more appropriate orientation. 
 
 # STRUCTURE
 The game will consist of 2 hubs within one themed world, (which is an Ice based environment). The following diagram down beneath is the "Ice World Layout" and shall illustrate through different sections within it.
