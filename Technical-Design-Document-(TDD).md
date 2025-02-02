@@ -55,10 +55,10 @@ With all the mentioned features, it accomplishes the task of creating a robust a
 
 # PROGRESSION DATA
 
-**GameInstance**
+**GameInstance:**
 Utilisation of the main Game Instance will allow for the carry over of information and data pertinent to the through game progression and form the bulk of the data that will form the Player profile and Save Game collection.
 
-**Level Access**
+**Level Access:**
 A key area which will require the cross game data integrity, will be the access to the progressive and subsequent levels. Especially through the earlier stages where the access to certain levels is restricted until the player has learnt the necessary skills, or have the necessary achievements in order to complete the level wishing to be accessed.  
 
 # UI
