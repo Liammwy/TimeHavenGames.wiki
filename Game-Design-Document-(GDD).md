@@ -1,8 +1,8 @@
-# PROJECT HOURGLASS 
+# Enfrosted 
 
 # OVERVIEW
 
-_A single-player, third-person action-platformer where you traverse a vibrant snow world, using various powers gained from snowmen's scarves to aid in traversal and exploration as you try and find your way home._
+_A single-player, third-person action-platformer where you traverse vibrant snowy levels using various powers gained from scarves stolen from snowmen. Collecting runes along the way to unlock hats to customise your character._
 
 **Genre:** 
 
@@ -12,25 +12,21 @@ _A single-player, third-person action-platformer where you traverse a vibrant sn
 Fans of cartoony 3D platformers, particularly those looking for engaging and varied player mechanics (Astro Bot proves there are lots of these, including many without a PS5!), fans of indie games with a chill aesthetic, people who may have been interested by time-based mechanics in games such as Quantum Break or TimeShift and were put off by the gritty tone.
 
 **Setting:** 
-Due to time machine hijinks, you are stranded in a world of different times and places spliced together. Aiming for a single unique and distinct type of environment along with multiple sub level sections in them. 
+A massive snowstorm has engulfed your village and turned everything, and everyone, you loved into snow! You just didn't make it into the cave in time before it hit, however some friendly penguins managed to pull you in to safety, you start in a cave on Penguin training day.
 
 **Gameplay:** 
-The player will have 2-3 permanent movement abilities to aid in traversal and exploration (TBA) and will temporarily be granted one of several time manipulation powers throughout the game (TBA), enabling new ways to interact with the world and access new places. 
+The player's permanent movement abilities are: Walking, Running, Jump, Double-jumping and Hover. These abilities aid in traversal and exploration. There are 3 temporary abilities gained from scarves (Fire-breath, Super-Jump, Time-slow) that will enable the players to interact with the world and explore new places.
 
 **Art:** 
 Radiant and Colourful. Cartoony, as well as soft, character/environment designs with chunky polygons. The minimalistic and abstract nature of low poly art allows us to produce unique and stylized visual designs for both player character and world environment. Should be snowy in theme.
 
 
 Player
-
 <img src="https://github.com/user-attachments/assets/08eb519a-ce7c-4b72-ba5b-f6400f0c10f9" width="400">
 
 
 General
-
 <img src="https://github.com/user-attachments/assets/a38698c5-2d62-4387-8a8b-c6f7ab5683f0" width="500">
-
-
 
 **Audio:** 
 Laid-back music and sound effects to assist with platformer type theme. Unique SFX required for each collectible type. SFX required for the player as they perform various key actions (e.g. jumping).
