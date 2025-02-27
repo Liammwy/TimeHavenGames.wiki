@@ -43,18 +43,40 @@ For beta, our goal is to create 2 levels (the super-jump and fire-breath) along 
 The diagram below shows the progression between the levels anticipated.
 
 **Tutorial Section:** 
-This is initial part/zone where the player starts out and gets introduced to the game controls and mechanics. 
+The first world the player is sent too. After the cutscene has played, they are then sent to this level to learn the game controls and simple mechanics through Penguin NPCs.
 
-**Mini-Hub 1:** 
-This section would be the first explorable part where the players can traverse through 2 sub-levels within here and find collectables to unlock entries into new areas in them. Time slow is the first ability given to the player so they utilise it wisely while platforming through the levels. They must complete the 2 sub-levels and collect the right collectables in order to proceed to the next Hub.
+**Hub Section:**
+After tutorial completion, the player is then sent to the hub world. This is the area in which the player can choose which level they would like to play first. Although levels are linear, the player is given the choice of which they would like to play first of their unlocked levels.
 
-**Mini-Hub 2:**
-Once the player finishes the first hub, they encounter a second hub where they unlock another time ability called "Object Shift". This will be used by the players in specific parts of the 2 sub levels within this Hub. 
+**Fire-breath level:**
+Fire-breath is one of the scarf abilities, and a level has been created around the use of fire breath using differing mechanics, such as melting blocks, lighting torches or activating geysers. All these mechanics are taught throughout the level.
 
-**Final Level/Hub:**
-After the player successfully venture through both the hubs, they shall find themselves in the Closing Level where they must combine both the powers they earned and bring them to use as they platform through the game's environmental obstacles. 
+*Level overview:*
+![image](https://github.com/user-attachments/assets/c4ec203e-f899-49d8-b82f-810fd59482bd)
+*Torch lighting area:*
+![image](https://github.com/user-attachments/assets/96d48205-c305-4ba9-bdae-e2d82ddc0fc1)
+*Geyser activation area:*
+![image](https://github.com/user-attachments/assets/a9be54fc-c304-4ed0-9b4b-747ac683a837)
+*Ice melting section:*
+![image](https://github.com/user-attachments/assets/bca69790-a219-4b83-807c-25ae6fd10b71)
 
-**World Layout:**
+
+**Super-jump level:**
+Another scarf ability is superjumping. Through this level the players will gain the ability to super jump to break blocks and jump over many differing obstacles.
+
+*Level overview:*
+![image](https://github.com/user-attachments/assets/0f1d13c4-9711-4af0-bcf5-d633db64da9c)
+*Breakable blocks:*
+![image](https://github.com/user-attachments/assets/3dc31c5a-c42d-4212-8177-3f646b443c26)
+![image](https://github.com/user-attachments/assets/3a6fb61a-e3f3-43f1-928f-207f0a884960)
+*Obstacles to avoid:*
+![image](https://github.com/user-attachments/assets/c69178f3-fc7a-4c2a-944e-271109a19560)
+
+**Hat shop level:**
+Hats are found around the map, and players can swap their hat out in this hat shop level. 
+*Level overview:*
+![image](https://github.com/user-attachments/assets/e07c1106-6c9f-4091-912a-94eebf3a91ef)
+
 
 
 ![Ice World Updated](https://github.com/user-attachments/assets/c8652468-a833-4e22-a2b1-732015aaa71d)
