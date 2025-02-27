@@ -77,15 +77,25 @@ Hats are found around the map, and players can swap their hat out in this hat sh
 *Level overview:*
 ![image](https://github.com/user-attachments/assets/e07c1106-6c9f-4091-912a-94eebf3a91ef)
 
+**General level layout**
+![Uploading newLevelLayout.png…]()
+
+**Collectables:**
+*Runes:* Scattered throughout the map, these are the games main "currency" or reason for exploration. Collecting all these runes will unlock a special hat at the end of the level for the player to equip. These runes also give a general sense of where to go.
+![image](https://github.com/user-attachments/assets/58bdbb5b-82fc-4a44-8240-961554738ed1)
 
 
-![Ice World Updated](https://github.com/user-attachments/assets/c8652468-a833-4e22-a2b1-732015aaa71d)
+*Hats:* Hats have two modes, one for "pickupable" and one for "non-pickupable". This allows customisation between if the player is able to collect it straight away, or if all runes within a level need to be collected before having access to this hat.
+*Unlocked hat:*
+![image](https://github.com/user-attachments/assets/6b36cbe4-91b5-4c6b-aec2-3834396fb308)
+*Locked hat:*
+![image](https://github.com/user-attachments/assets/f470abf8-ea58-435f-93cb-6c88be9b90ff)
 
-**Key Collectables:**
+*Jetpack refuelling:* Whilst in the air with your jetpack, refuelling can be achieved which will boost the jetpacks fuel back up to full; allowing for a further flight.
+![image](https://github.com/user-attachments/assets/213dc624-93cb-4335-b82b-58d62e3775b9)
 
-
-![Ice World Collectables](https://github.com/user-attachments/assets/1286fef5-1b81-4de9-9cee-a9cec34d90d4)
-
+*Checkpoints:* These are dotted around the map, and when the player dies they will respawn at their newest checkpoint.
+![image](https://github.com/user-attachments/assets/eca66075-982f-4884-a107-1ca7f74b8d38)
 
 **Metagame:**
 
@@ -94,7 +104,6 @@ We encourage the players to pursue certain level sections/challenges by providin
 There's a chance that players could miss a spot while traversing through a level, which now they can replay by finding those alternate routes and discover secret areas. Collecting all the Rune collectibles in a level encourage replayability by offering a cosmetic reward that can be worn at any time. Collecting all hats is an endgame goal, giving players a reason to return to levels and explore them fully.
 
 In a bigger project, this could culminate in an alternative ending (e.g. how Crash 2 handles the Gems)
-
 
 # GAMEPLAY
 ## DESIGN PILLARS
@@ -121,7 +130,6 @@ SCARF POWERS LIST:
 
 # UI/UX
 As our game goes through different phases of progress, we have created some UI concept art images that we will work upon to make sure that its easy and simple for the player to visually see while the play the game. Below are some pictures that indicates our idea with bringing out an intuitive UI design to our game. 
-
 
 ![Rune Collectable UI](https://github.com/user-attachments/assets/4d147f1e-e41d-48ef-9688-e46ca1f41c53)
 
