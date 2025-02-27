@@ -36,7 +36,11 @@ Using structs to organise and contain the variables and states of the character 
 A secondary feature that has arrisen during the development phase of this system, is the ability to manipulate the 'return' point for the player when returning to the hub world, along with their rotation. this would give a more natural feel to the loaded level begining at a more appropriate orientation. 
 
 # STRUCTURE
-The game will consist of 2 hubs within one themed world, (which is an Ice based environment). The following diagram down beneath is the "Ice World Layout" and shall illustrate through different sections within it.
+The game will initially started out in a Tutorial "cave" world, where basic movement mechanics are taught. After completing this tutorial world, the player is the sent to the games Hub world which will initially consist of 3 portals for each of our scarf mechanics, along with a final 4th level that combines all scarf powers into one level.
+
+For beta, our goal is to create 2 levels (the super-jump and fire-breath) along with the tutorial section. After completion of these 2 levels, a cutscene will play showing extra levels are anticipated, however not included in the game.
+
+The diagram below shows the progression between the levels anticipated.
 
 **Tutorial Section:** 
 This is initial part/zone where the player starts out and gets introduced to the game controls and mechanics. 
@@ -83,17 +87,15 @@ The game will be designed for gamepad. As a 3D platformer, it will provide the p
 ## ABILITIES
 
 **General Moveset:** 
-The player's default moveset consists of a double jump and a temporary hover in mid-air.
+The player's default moveset consists of walking, running, a normal jump and a double jump and a temporary hover in mid-air.
 
 **Scarf Powers**
-Throughout the game are many snowmen, snowmen can be found wearing special scarves that the player can pick-up to gain access to an ability for as long as that scarf is worn. This will place the currently worn scarf (if there is one) on the snowman.
+Throughout the game are many snowmen, snowmen can be found wearing special scarves that the player can pick-up to gain access to an ability for as long as that scarf is worn.
 
 SCARF POWERS LIST:
 * Super Jump: Jump substantially higher than the default jump. This added jumping power can be used to break objects and hit buttons above the player.
 * Time Slow: Put the entire world except the player in slow motion whilst the player is moving. This will allow the player to interact with objects in different ways (e.g. jumping on bombs that would otherwise explode, to use them as platforms)
 * Fire Breath: Player gets the power to breathe fire, allowing them to destroy certain objects and ignite torches to trigger events.
-* Burrowing: Player can dig underground, which can be used to get under low gaps, dig up collectibles, and dig up walls.
-
 
 # UI/UX
 As our game goes through different phases of progress, we have created some UI concept art images that we will work upon to make sure that its easy and simple for the player to visually see while the play the game. Below are some pictures that indicates our idea with bringing out an intuitive UI design to our game. 
