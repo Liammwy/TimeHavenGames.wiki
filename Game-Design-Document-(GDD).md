@@ -169,14 +169,9 @@ A simplistic UI style is the aim for the game. With minimal on-screen distractio
 
 WIP
 
-
 # Materials
 
 The materials used in the project are predominantly from the meshes that were designed and textured inside of Blender. All of the materials have no added affects aside from those whose have been modified to work with an ambient occlusion effect.
-
-**Ambient Occlusion**
-
-There is an ambient occlusion effect that works by  when the camera is within a certain distance of an object which has an attached affect can see through this material. It means that when the player moves in front of a rock for example the camera can see through this showing the player character.
 
 **Material Physics**
 
