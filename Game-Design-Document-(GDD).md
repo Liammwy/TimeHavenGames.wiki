@@ -129,16 +129,39 @@ SCARF POWERS LIST:
 * Fire Breath: Player gets the power to breathe fire, allowing them to destroy certain objects and ignite torches to trigger events.
 
 # UI/UX
-As our game goes through different phases of progress, we have created some UI concept art images that we will work upon to make sure that its easy and simple for the player to visually see while the play the game. Below are some pictures that indicates our idea with bringing out an intuitive UI design to our game. 
+A simplistic UI style is the aim for the game. With minimal on-screen distractions at any given time.
 
-![Rune Collectable UI](https://github.com/user-attachments/assets/4d147f1e-e41d-48ef-9688-e46ca1f41c53)
+*Splash-screen:** When the game first loads up, a splash-screen displaying the plugins used, the game-engine used and our games logo shows is displayed.
+![image](https://github.com/user-attachments/assets/1618ce48-135f-4ef2-924d-5c6aeb60c896)
 
+**Starting Menu:** Upon the splash screen finishing, the start menu is then displayed. With options for playing the game, settings, or quitting the game.
+![image](https://github.com/user-attachments/assets/d5493667-5b96-49d9-8327-c350bde696aa)
 
-![Time Slow UI Concept Art](https://github.com/user-attachments/assets/8ec1393e-41fa-4e01-aac5-e3d176269bd8)
+**Tutorials:** Upon interacting with a quest NPC, a tutorial box will be displayed including the name of the NPC, visual on how to skip dialogue, the actual dialogue text, and how many pages of dialogue there are.
+![image](https://github.com/user-attachments/assets/4676897b-de76-492a-906f-2247d402ea4b)
 
+**Hover bar:** When hovering, a simplistic progress bar is displayed to show how much fuel is left.
+![image](https://github.com/user-attachments/assets/38b999ec-7afe-48ad-9823-1f4da93df5cc)
 
-![Equiped Ability displayed in a Watch UI](https://github.com/user-attachments/assets/9d63979d-ffd5-435e-9470-5d28775fc365)
+**Scarf equipped:** When equipping different scarfs, UI will be updated that will show you which ability you have equipped, with the colour of the scarf and text changing based upon the scarf type.
+![image](https://github.com/user-attachments/assets/143ebc7a-7e64-4df6-bf67-8d7e36c5d875) 
+![image](https://github.com/user-attachments/assets/775f9fd4-d493-45ae-ac3b-1e7201a9623d) 
+![image](https://github.com/user-attachments/assets/9fa30232-8142-4a84-b181-bec78eff6160)
 
+**Interaction:** Certain items within the game are able to be interacted with. These items display a pop-up UI that will tell the user how to interact with the item, and in certain cases give more information regarding their use.
+![image](https://github.com/user-attachments/assets/9d0a0a37-df18-4675-ad0c-c34162c2a7eb)
+![image](https://github.com/user-attachments/assets/6c11542d-94a3-4dff-9ed8-29e61288ad76)
+![image](https://github.com/user-attachments/assets/756dadce-01ab-4d6b-9b98-6acbc6aefdd4)
+
+**Item pickup / item yoinked:** Upon picking up a scarf or hat, and losing the scarf to the snowmen, a UI will pop-up showing in blue if it's been collected, or red to indicate it's been taken away.
+![image](https://github.com/user-attachments/assets/a79e3bc9-a168-4bcc-b701-5507f1a454aa)
+![image](https://github.com/user-attachments/assets/f330c144-bea9-4a54-937c-b22355ff87d6)
+
+**Rune count:** The number of runes you have collected, along with the total number of runes in the level is permanently displayed in the top left corner. Upon collecting a rune, a little snowball will be thrown by the snowman, and upon exploding the rune number will change.
+![image](https://github.com/user-attachments/assets/9bc49ea7-ae9c-4226-8ae2-0f7b9e76f4fa)
+
+**Death screen:** Upon dying, the screen quickly fades to black and an ice pun is thrown into the screen, allowing a bit of humour from the mistake of the player. The screen then fades back to the game screen.
+![image](https://github.com/user-attachments/assets/9bc49ea7-ae9c-4226-8ae2-0f7b9e76f4fa)
 
 # Camera
 
