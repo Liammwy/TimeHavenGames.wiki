@@ -69,6 +69,7 @@ Main Menu
 Loading Screen (not currently in use)
 Game screen
 Pause menu
+Settings menu (not currently in use)
 
 # AUDIO
 
