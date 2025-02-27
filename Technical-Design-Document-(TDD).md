@@ -64,13 +64,11 @@ A key area which will require the cross game data integrity, will be the access 
 # UI
 **All UI Screens:**
 
+Splash Screen
 Main Menu
-
-Game UI
-
-Options UI
-
-(NEEDS FINALISING)
+Loading Screen (not currently in use)
+Game screen
+Pause menu
 
 # AUDIO
 
