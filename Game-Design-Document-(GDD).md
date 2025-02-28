@@ -9,7 +9,7 @@ _A single-player, third-person action-platformer where you traverse vibrant snow
 3D Action-Platformer, Collectathon
 
 **Target audience:** 
-Fans of cartoony 3D platformers, particularly those looking for engaging and varied player mechanics (Astro Bot proves there are lots of these, including many without a PS5!), fans of indie games with a chill aesthetic, people who may have been interested by time-based mechanics in games such as Quantum Break or TimeShift and were put off by the gritty tone.
+Fans of cartoony 3D platformers, particularly those looking for engaging and varied player mechanics (Astro Bot proves there are lots of these, including many without a PS5!), fans of bright/atmospheric indie games.
 
 **Setting:** 
 A massive snowstorm has engulfed your village and turned everything, and everyone, you loved into snow! You just didn't make it into the cave in time before it hit, however some friendly penguins managed to pull you in to safety, you start in a cave on Penguin training day.
