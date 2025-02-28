@@ -71,6 +71,31 @@ Game screen
 Pause menu
 Settings menu (not currently in use)
 
+## UI GLYPHS
+Glyphs are in-text pictures of input commands, used for player prompts.
+
+<img src="https://media.discordapp.net/attachments/842011638440919040/1345076406744383519/image.png?ex=67c33b85&is=67c1ea05&hm=328afa16c7f41824f25056a5ae366792d9141ba52d123eab189d84b1a8b37bf0&=&format=webp&quality=lossless" width="400">
+
+
+To use glyphs within NPC dialogue:
+
+" > " = right face button
+
+" < " = left face button
+
+" £ " = top face button
+
+" $ " = bottom face button
+
+" % " = right bumper
+
+" · " = left bumper
+
+" ~ "  (PLACEHOLDER FOR ANOTHER INPUT)
+
+" @ " (PLACEHOLDER FOR ANOTHER INPUT)
+
+
 # AUDIO
 
 FMOD is a powerful audio middleware that integrates seamlessly with Unreal Engine, offering a range of benefits for developers. It provides us a comprehensive suite of tools for creating, implementing and managing complex audio system. This involves the support for 3D audio, environmental effects, and interactive music. 
