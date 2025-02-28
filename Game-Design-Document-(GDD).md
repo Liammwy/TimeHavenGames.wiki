@@ -109,7 +109,7 @@ In a bigger project, this could culminate in an alternative ending (e.g. how Cra
 * Tone: The game will generally evoke a sense of atmosphere and relaxed wonder through pleasant, mystical scenery and music. There will be funny background scenes involving snowmen (and snow penguins?) to prevent things from becoming too drab.
 
 ## CONTROLS
-The game will be designed for gamepad. As a 3D platformer, it will provide the player with smooth feeling repeatable jumps as well as responsive jump handling.
+![image](https://media.discordapp.net/attachments/842011638440919040/1345083147229991052/image.png?ex=67c341cc&is=67c1f04c&hm=1012d20b7b5a71051a86ab735a25313b0e23eb7d898b4d8c026ffa5a9f0f578e&=&format=webp&quality=lossless)
 
 ## ABILITIES
 
