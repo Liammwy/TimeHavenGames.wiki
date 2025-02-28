@@ -31,8 +31,42 @@ Event Dispatchers are an efficient way for one object to send a signal to many o
 
 [This short video explains how they work in UE5.](https://youtu.be/5GYsTTcGGJo)
 
-# LEVEL SCENES
-(TO BE WRITTEN)
+# LEVEL BUILDING
+
+## LEVEL ELEMENTS SETUP
+* Land Chunks: Used to build the land geometry for levels. Please use these Blueprints instead of placing Static Mesh actors directly, because this lets us make changes to every chunk instance at once!
+
+Found in: /Content/Blueprints/Level/LandChunks
+
+![image](https://media.discordapp.net/attachments/842011638440919040/1345091134749413407/image.png?ex=67c3493d&is=67c1f7bd&hm=ebe6723cfb25579462a992c4ed5ddd667b6864bab122d079144341da9653f640&=&format=webp&quality=lossless)
+
+* Trees: Similar to land chunks above, when placing trees please use the blueprints in /Content/Blueprints/Level/Decorations which are set up with custom collision (so player can't use tree to break level design)
+
+![image](https://media.discordapp.net/attachments/842011638440919040/1345092503761850498/image.png?ex=67c34a83&is=67c1f903&hm=461659022c48cdad0e2e549b8c45e58a3d0a6d9014a3f7a1ab2c18fc43857060&=&format=webp&quality=lossless)
+
+* Talking NPCs: Talking Snowmen, Penguins and Signposts all use the same BP, BP_TalkingNPC. Found at /Content/Blueprints/Level/BP_TalkingNPC. Use the Visuals Type Enum field to set its appearance.
+
+![image](https://media.discordapp.net/attachments/842011638440919040/1345093368945971200/image.png?ex=67c34b51&is=67c1f9d1&hm=76a3b8bedac264c5aced3893de13e75d1e3d9b0c42a67a2289be72362861f02e&=&format=webp&quality=lossless)
+
+* Moving Path Objects: Any Actor can be set up to move along a custom set path using the BP_MultiPatrolPath Blueprint in /Content/Blueprints/Level/Spikes/BP_MultiPatrolPath. This uses a spline to send objects either one way (warping back to the start on reaching the end) or 'Ping Pong' (reverse direction when reaching the end) along a path with any number of points. Multiple actors can be assigned to follow the path.
+
+![image](https://media.discordapp.net/attachments/842011638440919040/1345093719921004688/image.png?ex=67c34ba5&is=67c1fa25&hm=45e4eb42c6f2a90be7c9b8b30e2296dc3dafbf46dbd15b557e3f22eeef287753&=&format=webp&quality=lossless)
+
+* Torches: Torches can be ignited using Fire Breath. They can be rigged so igniting one or several torches together can trigger level events. The torch event logic is split between several BPs for modularity, so new events we make can be built with new BPs without affecting existing assets.
+
+BP_FireBreathTorch: The torch itself.
+
+BP_TorchEventManager_MultiTorch: Tracks the ignition state of multiple torches, and when they are all lit, fires an event to a BP_TorchEventListener Actor.
+
+BP_TorchEventListener: Runs the logic for an event triggered by torches.
+
+To set up a torch event in a level, place a BP_TorchEventManager_MultiTorch actor and your desired child of BP_TorchEventListener in the level. Ensure Torch/Event Listener references are set up on the Manager (see below).
+
+![image](https://media.discordapp.net/attachments/842011638440919040/1345095958148419685/image.png?ex=67c34dbb&is=67c1fc3b&hm=43d59098b6da30d3e56241ecc6e83866be99b31538e0b0d3c093acc88d14a907&=&format=webp&quality=lossless)
+
+To make new torch events in future, make a child actor of BP_TorchEventListener. Then, override its 'Respond To All Torches Ignited' event (see below).
+
+![image](https://media.discordapp.net/attachments/842011638440919040/1345096087119073390/image.png?ex=67c34dd9&is=67c1fc59&hm=cfb9bfb3ec1602d1e8b916273d185552fc0dd279f08a6a95d0681800fa9eb68a&=&format=webp&quality=lossless)
 
 # ANIMATION
 
