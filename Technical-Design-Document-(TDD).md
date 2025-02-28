@@ -100,13 +100,12 @@ To use glyphs within NPC dialogue:
 
 FMOD is a powerful audio middleware that integrates seamlessly with Unreal Engine, offering a range of benefits for developers. It provides us a comprehensive suite of tools for creating, implementing and managing complex audio system. This involves the support for 3D audio, environmental effects, and interactive music. 
 
-Unreal has a plugin that allows us to use FMOD's audio directly within the engine. Therefore, its integration simplifies the process of implementing audio systems and ensures compatibility with Unreal's Workflow. FMOD has detailed documentation and a supportive community, making things easy for troubleshooting issues and gaining best practices for sound implementation.
+Unreal has a plugin that allows us to use FMOD's audio directly within the engine. Therefore, its integration simplifies the process of implementing audio systems and ensures compatibility with Unreal's Workflow. FMOD has detailed documentation and a supportive community, making things easy for troubleshooting issues and gaining best practices for sound implementation.#
 
-**Background Music:**
-(TO BE WRITTEN)
+## BASIC FMOD GUIDE:
 
-**Sound Effects:**
-(TO BE WRITTEN)
+https://uweacuk-my.sharepoint.com/:w:/g/personal/james2_dempsey_live_uwe_ac_uk/EU_8OCGqtqxIo-d4ImoPyPMBbsZP0MyNAWXk7p6NCkkU4w?e=ixb9jm
+
 
 # OPTIONS DATA
 (TO BE WRITTEN)
