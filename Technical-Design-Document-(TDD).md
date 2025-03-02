@@ -34,6 +34,11 @@ Event Dispatchers are an efficient way for one object to send a signal to many o
 # LEVEL BUILDING
 
 ## LEVEL ELEMENTS SETUP
+* Checkpoints: Respawn points for the player on death. They point the player in the direction shown on the blue arrow (indicated in game) and reset the camera to ensure the user is always shown the correct forwards direction to proceed. This is controlled by the child component FacePlayer.
+
+![image](https://cdn.discordapp.com/attachments/842011638440919040/1345884199487410290/image.png?ex=67c62bd6&is=67c4da56&hm=4c221588a1aafaada2d2fb9b2e20745f24068ac976a0f4977306936697bf4c34&)
+
+
 * Land Chunks: Used to build the land geometry for levels. Please use these Blueprints instead of placing Static Mesh actors directly, because this lets us make changes to every chunk instance at once!
 
 Found in: /Content/Blueprints/Level/LandChunks
