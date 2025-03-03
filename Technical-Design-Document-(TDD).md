@@ -148,7 +148,7 @@ If time allows, an autosave feature complete with Autosave Icon, may be created 
 
 # Camera
 
-**Spline Camera**
+## Spline Camera
 The new camera system operates by moving along a spline. The spline is simply the path that it follows it moves around. It will be fixed on the location of the player character whilst also maintaining a movement lag making the camera act in a move cinematic way. 
 
 To set up this new camera system you need to 
@@ -162,3 +162,6 @@ To set up this new camera system you need to
 4) Move the tigger volumes to where you want to start the new camera system and where you want it to end.
 
 5) DO NOT SET AS MAIN CAMERA - the trigger volumes do that for you.
+
+## Spline Camera Transition Volume
+
