@@ -176,4 +176,4 @@ To set up this new camera system you need to
 
 A volume that makes the transition from default player to spline camera smoother. To use it, level builders must place it at either end of the 2D splie camera sections. When placed it will have a red cylinder in the centre (showcasing the pivot of the volume) as well as 4 white pillars in the corners of the volume (showcasing the edges/bounds), this can be seen in the diagram below:
 
-<img src="![image](https://github.com/user-attachments/assets/74a8b1d5-5386-4d40-b376-7c710a117ac6)?ex=67c33b85&is=67c1ea05&hm=328afa16c7f41824f25056a5ae366792d9141ba52d123eab189d84b1a8b37bf0&=&format=webp&quality=lossless" width="400">
+<img src="https://cdn.discordapp.com/attachments/1291378092002119796/1346132033298235402/image.png?ex=67c712a6&is=67c5c126&hm=bf19c37253d2ead39dfb78ec61c652ff8628891b118146aa4f13bcd65cd1dc99&" width="400">
