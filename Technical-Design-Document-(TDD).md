@@ -161,37 +161,37 @@ The save game system ensures that player progress and game state are preserved b
 
 The GameInstance bp_GlobalGameInstance class serves as a persistent manager throughout the game's runtime:​
 
-* Persistence Across Levels: GameInstance remains active across level transitions, making it ideal for storing data that needs to persist during a single play session. For example, player statistics or inventory can be managed here.​
+** Persistence Across Levels:** GameInstance remains active across level transitions, making it ideal for storing data that needs to persist during a single play session. For example, player statistics or inventory can be managed here.​
 
-* Session-Limited Data: It's important to note that while GameInstance persists during gameplay, it does not retain data after the game is closed. Therefore, it's not suitable for long-term data storage.​
+** Session-Limited Data:** It's important to note that while GameInstance persists during gameplay, it does not retain data after the game is closed. Therefore, it's not suitable for long-term data storage.​
 
 ## Role of SaveGame
 
 The SaveGame class is designed for long-term data persistence:​
 
-* Persistent Storage: SaveGame allows data to be written to disk, ensuring it can be retrieved even after the game is closed and reopened. This is essential for saving player progress, settings, and other critical information.​
+** Persistent Storage:** SaveGame allows data to be written to disk, ensuring it can be retrieved even after the game is closed and reopened. This is essential for saving player progress, settings, and other critical information.​
 
-* Data Management: By creating a custom SaveGame class, we can define specific variables to store, such as player location, unlocked assets, and game settings. This class acts as a blueprint for the data we want to save.​
+** Data Management:** By creating a custom SaveGame class, we can define specific variables to store, such as player location, unlocked assets, and game settings. This class acts as a blueprint for the data we want to save.​
 
 ## How We Implemented Our Save System
 To ensure persistent game data, we created a custom SaveGame class, leveraging structs as the primary method of organizing and storing data. Using structs allows us to group related information into a single structure, making data management more efficient and scalable.
 
 ## Saving Data:
-1. Data Collection
-  * The GameInstance acts as a session manager, maintaining key gameplay data across level transitions.
-  * When a save is triggered, relevant data is pulled from various components and stored within our structured SaveGame object.
-2. Struct-Based Data Organization
-* * Instead of saving individual variables directly, we structured our data using Unreal Engine structs, grouping relevant elements like player stats, abilities, and game progression into a single, organised format.
-* * This approach minimises redundancy, simplifies data handling, and ensures that adding new data fields remains straightforward.
-3. Writing to Disk
-* * Once the necessary data is assigned to the SaveGame struct, we use the Save Game to Slot function to store it persistently. This ensures that when the game is reopened, all progress and settings remain intact.
+**Data Collection**
+* The GameInstance acts as a session manager, maintaining key gameplay data across level transitions.
+* When a save is triggered, relevant data is pulled from various components and stored within our structured SaveGame object.
+**Struct-Based Data Organisation**
+* Instead of saving individual variables directly, we structured our data using Unreal Engine structs, grouping relevant elements like player stats, abilities, and game progression into a single, organised format.
+* This approach minimises redundancy, simplifies data handling, and ensures that adding new data fields remains straightforward.
+**Writing to Disk**
+* Once the necessary data is assigned to the SaveGame struct, we use the Save Game to Slot function to store it persistently. This ensures that when the game is reopened, all progress and settings remain intact.
 ## Loading Data:
-1. Retrieving Save Data
-* * At launch or level load, we use Load Game from Slot to fetch the stored data from disk.
+**Retrieving Save Data**
+* At launch or level load, we use Load Game from Slot to fetch the stored data from disk.
 The saved struct is then applied back to the GameInstance, repopulating all key variables.
-2. Applying Data
-* * Rather than manually reassociating each saved variable, we extract the struct data and apply it in bulk.
-* * This maintains efficiency and allows for easy modifications without disrupting the core save/load process.
+**Applying Data**
+* Rather than manually reassociating each saved variable, we extract the struct data and apply it in bulk.
+* This maintains efficiency and allows for easy modifications without disrupting the core save/load process.
 
 ## Future Development: Dynamic Struct-Based Level Management
 To further enhance efficiency, we are planning a system that generates a dynamic struct at pre-runtime, based on the levels available within the project directory. This system will allow us to:
