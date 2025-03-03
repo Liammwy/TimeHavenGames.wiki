@@ -15,7 +15,7 @@ Fans of cartoony 3D platformers, particularly those looking for engaging and var
 A massive snowstorm has engulfed your village and turned everything, and everyone, you loved into snow! You just didn't make it into the cave in time before it hit, however some friendly penguins managed to pull you in to safety, you start in a cave on Penguin training day.
 
 **Gameplay:** 
-The player's permanent movement abilities are: Walking, Running, Jump, Double-jumping and Hover. These abilities aid in traversal and exploration. There are 3 temporary abilities gained from scarves (Fire-breath, Super-Jump, Time-slow) that will enable the players to interact with the world and explore new places.
+The player's permanent movement abilities are: Running, Jumping, Double-jumping and Hovering. These abilities aid in traversal and exploration. There are 3 temporary abilities gained from scarves (Fire-breath, Super-Jump, Time-slow) that will enable the players to interact with the world and explore new places.
 
 **Art:** 
 Radiant and Colourful. Cartoony, as well as soft, character/environment designs with chunky polygons. The minimalistic and abstract nature of low poly art allows us to produce unique and stylized visual designs for both player character and world environment. Should be snowy in theme.
