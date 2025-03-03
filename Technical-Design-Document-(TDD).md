@@ -69,7 +69,7 @@ To make new torch events in future, make a child actor of BP_TorchEventListener.
 
 ![image](https://media.discordapp.net/attachments/842011638440919040/1345096087119073390/image.png?ex=67c34dd9&is=67c1fc59&hm=cfb9bfb3ec1602d1e8b916273d185552fc0dd279f08a6a95d0681800fa9eb68a&=&format=webp&quality=lossless)
 
-# ANIMATION
+# PLAYER ANIMATION
 
 Unreal Engine 5's Animation Blueprints and system offers powerful tools for creating and managing complex animations in our game. Down below are the listed key methods and techniques that are utilized for setting up the player's animation aspect:
 
