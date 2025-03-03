@@ -174,6 +174,27 @@ To set up this new camera system you need to
 
 ## Spline Camera Transition Volume
 
-A volume that makes the transition from default player to spline camera smoother. To use it, level builders must place it at either end of the 2D splie camera sections. When placed it will have a red cylinder in the centre (showcasing the pivot of the volume) as well as 4 white pillars in the corners of the volume (showcasing the edges/bounds), this can be seen in the diagram below:
+A volume that makes the transition from the default player camera to spline camera smoother. To use it, level builders must place it at either end of the 2D spline camera sections. When placed it will have a red cylinder in the centre (showcasing the pivot of the volume, but used as **Target** when in play mode) as well as 4 white pillars in the corners of the volume (showcasing the edges/bounds), this can be seen in the diagrams below:
 
+**In Editor Mode**
 <img src="https://cdn.discordapp.com/attachments/1291378092002119796/1346132033298235402/image.png?ex=67c712a6&is=67c5c126&hm=bf19c37253d2ead39dfb78ec61c652ff8628891b118146aa4f13bcd65cd1dc99&" width="600">
+
+**In Play Mode**
+<img src="https://media.discordapp.net/attachments/1291378092002119796/1346132033692237895/image.png?ex=67c712a6&is=67c5c126&hm=161549e9481dc0e6de94f8927fb9454c4c7c6659be20edebfd88ce1ada0adbd1&=&format=webp&quality=lossless&width=1104&height=526" width="600">
+
+Once placed, to ensure functionality, some default variables must be changed/setup based on the requirements:
+
+**Key**
+**Name (Variable [Use Case] - Description**
+
+**Actor for Direction** (BP_CameraTrack) [Essential] - The camera used in spline section, to find the direction the player should be looking when entering it. The eyedropper tool must be used to select the required camera
+
+**Entering Volume** (Boolean) [Essential] - Is the volume used as an exit or entrance.
+
+**Lock User Camera Control** (Boolean) [Situational] - Determines if the player should still be able to move the camera in some capacity
+
+**Angle Sharpness** (Float) [Situational] - The cone angle range for the camera when in the volume (will always look at the **Target**, but what leeway does it have)
+
+**Camera Push Speed** (Float) [Situational] - Speed that the volume pushes the camera towards target
+
+When playing the game the camera will look at the **Target** (red cylinder) which is placed according to **Actor for Direction** as well as **Angle Sharpness**.
