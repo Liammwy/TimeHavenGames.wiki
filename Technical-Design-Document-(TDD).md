@@ -91,7 +91,7 @@ The placement of these icicles varies:
 * Falling Icicles – A unique hazard we have experimented with, larger icicles break loose and fall when the player approaches. **These serve two functions:**
 * If the player is caught underneath, they will be instantly killed.
 * However, if timed correctly, they can be used as falling platforms, allowing the player to jump on top before they hit the ground.
-* This mechanic is intended to work alongside the time-slow ability (currently under development), allowing players to strategically navigate falling icicles in high-difficulty sections.
+This mechanic is intended to work alongside the time-slow ability (currently under development), allowing players to strategically navigate falling icicles in high-difficulty sections.
 
 **Kill Volumes – Preventing Infinite Falls**
 To prevent soft-lock scenarios where the player falls indefinitely, Kill Volumes have been implemented. These invisible zones serve as a safeguard against leaving the playable area. If the player misses a platform or falls beyond a designated boundary, they will be reset to the last checkpoint in the same way as a standard death. This ensures smooth gameplay flow while preventing frustration caused by unintended infinite falls.
