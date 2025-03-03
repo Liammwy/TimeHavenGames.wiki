@@ -174,6 +174,7 @@ To set up this new camera system you need to
 
 ## Spline Camera Transition Volume
 
+### Description
 A volume that makes the transition from the default player camera to spline camera smoother. To use it, level builders must place it at either end of the 2D spline camera sections. When placed it will have a red cylinder in the centre (showcasing the pivot of the volume, but used as **Target** when in play mode) as well as 4 white pillars in the corners of the volume (showcasing the edges/bounds), this can be seen in the diagrams below:
 
 **In Editor Mode**
@@ -184,6 +185,7 @@ A volume that makes the transition from the default player camera to spline came
 
 <img src="https://media.discordapp.net/attachments/1291378092002119796/1346132033692237895/image.png?ex=67c712a6&is=67c5c126&hm=161549e9481dc0e6de94f8927fb9454c4c7c6659be20edebfd88ce1ada0adbd1&=&format=webp&quality=lossless&width=1104&height=526" width="600">
 
+### Variable Setup
 Once placed, to ensure functionality, some default variables must be changed/setup based on the requirements:
 
 **Key**
@@ -199,4 +201,5 @@ Once placed, to ensure functionality, some default variables must be changed/set
 
 **Camera Push Speed** (Float) [Situational] - Speed that the volume pushes the camera towards target
 
-When playing the game the camera will look at the **Target** (red cylinder) which is placed according to **Actor for Direction** as well as **Angle Sharpness**.
+### Gameplay 
+When playing the game the camera will look at the **Target** (red cylinder) which is placed according to **Actor for Direction** as well as **Angle Sharpness**. This allows the default player camera to be setup/looking in the same direction the 2D spline camera will.
