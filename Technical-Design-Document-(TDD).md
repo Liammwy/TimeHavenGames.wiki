@@ -178,22 +178,22 @@ To ensure persistent game data, we created a custom SaveGame class, leveraging s
 
 ## Saving Data:
 1. Data Collection
-* The GameInstance acts as a session manager, maintaining key gameplay data across level transitions.
-* When a save is triggered, relevant data is pulled from various components and stored within our structured SaveGame object.
+* * The GameInstance acts as a session manager, maintaining key gameplay data across level transitions.
+* * When a save is triggered, relevant data is pulled from various components and stored within our structured SaveGame object.
 2. Struct-Based Data Organization
-* Instead of saving individual variables directly, we structured our data using Unreal Engine structs, grouping relevant elements like player stats, abilities, and game progression into a single, organised format.
-* This approach minimises redundancy, simplifies data handling, and ensures that adding new data fields remains straightforward.
+* * Instead of saving individual variables directly, we structured our data using Unreal Engine structs, grouping relevant elements like player stats, abilities, and game progression into a single, organised format.
+* * This approach minimises redundancy, simplifies data handling, and ensures that adding new data fields remains straightforward.
 3. Writing to Disk
-* Once the necessary data is assigned to the SaveGame struct, we use the Save Game to Slot function to store it persistently. This ensures that when the game is reopened, all progress and settings remain intact.
+* * Once the necessary data is assigned to the SaveGame struct, we use the Save Game to Slot function to store it persistently. This ensures that when the game is reopened, all progress and settings remain intact.
 ## Loading Data:
 1. Retrieving Save Data
-* At launch or level load, we use Load Game from Slot to fetch the stored data from disk.
+* * At launch or level load, we use Load Game from Slot to fetch the stored data from disk.
 The saved struct is then applied back to the GameInstance, repopulating all key variables.
 2. Applying Data
-* Rather than manually reassociating each saved variable, we extract the struct data and apply it in bulk.
-* This maintains efficiency and allows for easy modifications without disrupting the core save/load process.
+* * Rather than manually reassociating each saved variable, we extract the struct data and apply it in bulk.
+* * This maintains efficiency and allows for easy modifications without disrupting the core save/load process.
 
-# Future Development: Dynamic Struct-Based Level Management
+## Future Development: Dynamic Struct-Based Level Management
 To further enhance efficiency, we are planning a system that generates a dynamic struct at pre-runtime, based on the levels available within the project directory. This system will allow us to:
 * Automatically detect and register new levels without manual configuration.
 * Store level-specific data, such as completion status, unlock conditions, and player progress, in a structured format.
