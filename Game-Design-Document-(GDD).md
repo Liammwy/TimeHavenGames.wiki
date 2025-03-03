@@ -140,6 +140,7 @@ A simplistic UI style is the aim for the game. With minimal on-screen distractio
 ![image](https://github.com/user-attachments/assets/38b999ec-7afe-48ad-9823-1f4da93df5cc)
 
 **Scarf equipped:** When equipping different scarfs, UI will be updated that will show you which ability you have equipped, with the colour of the scarf and text changing based upon the scarf type.
+
 ![image](https://github.com/user-attachments/assets/143ebc7a-7e64-4df6-bf67-8d7e36c5d875) 
 ![image](https://github.com/user-attachments/assets/775f9fd4-d493-45ae-ac3b-1e7201a9623d) 
 ![image](https://github.com/user-attachments/assets/9fa30232-8142-4a84-b181-bec78eff6160)
@@ -158,12 +159,6 @@ A simplistic UI style is the aim for the game. With minimal on-screen distractio
 
 **Death screen:** Upon dying, the screen quickly fades to black and an ice pun is thrown into the screen, allowing a bit of humour from the mistake of the player. The screen then fades back to the game screen.
 ![image](https://github.com/user-attachments/assets/9bc49ea7-ae9c-4226-8ae2-0f7b9e76f4fa)
-
-# Camera
-
-**Camera transition**
-
-WIP
 
 # Materials
 
