@@ -9,10 +9,6 @@
 
 **Player Count:** 1 (Single-Player)
 
-**Number of Saved Games:** (NEEDS DECIDING)
-
-**Key Design Principles:** (TO BE WRITTEN)
-
 # CODING STANDARDS
 When working with Unreal Engine's Blueprint Logic, following coding standards helps maintain clarity, consistency and ease of collaboration. During our development stages, we have organized and structured the blueprints in a way that its readable and understandable for anyone who views it. Here are some of the coding practices that are followed here to keep things professional:
 
