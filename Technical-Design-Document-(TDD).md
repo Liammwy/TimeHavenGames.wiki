@@ -90,7 +90,7 @@ With all the mentioned features, it accomplishes the task of creating a robust a
 
 # PROGRESSION DATA
 
-**GameInstance:**
+**Game Instance:**
 Utilisation of the main Game Instance will allow for the carry over of information and data pertinent to the through game progression and form the bulk of the data that will form the Player profile and Save Game collection.
 
 **Level Access:**
@@ -141,17 +141,10 @@ Unreal has a plugin that allows us to use FMOD's audio directly within the engin
 
 https://uweacuk-my.sharepoint.com/:w:/g/personal/james2_dempsey_live_uwe_ac_uk/EU_8OCGqtqxIo-d4ImoPyPMBbsZP0MyNAWXk7p6NCkkU4w?e=ixb9jm
 
-
-# OPTIONS DATA
-(TO BE WRITTEN)
-
 # SAVE DATA
 Use of Structs where possible to ensure consistency of information being passed, along with efficiency of such data (reducing duplicates). The BP_Global_GameInstance will be the only game instance used, and as such will be called via event dispatchers and custom functions.
 Save Profiles will be created to integrate with the menu structure, allowing for external save data to be created using the GameInstance struct data. 
 If time allows, an autosave feature complete with Autosave Icon, may be created if time permits.
-
-# STEAM INTEGRATION
-(If we're aiming for a Steam release? NEEDS DECIDING)
 
 # Camera
 
