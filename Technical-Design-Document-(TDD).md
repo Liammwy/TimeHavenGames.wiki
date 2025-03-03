@@ -178,8 +178,8 @@ To ensure persistent game data, we created a custom SaveGame class, leveraging s
 
 ## Saving Data:
 1. Data Collection
-* * The GameInstance acts as a session manager, maintaining key gameplay data across level transitions.
-* * When a save is triggered, relevant data is pulled from various components and stored within our structured SaveGame object.
+  * The GameInstance acts as a session manager, maintaining key gameplay data across level transitions.
+  * When a save is triggered, relevant data is pulled from various components and stored within our structured SaveGame object.
 2. Struct-Based Data Organization
 * * Instead of saving individual variables directly, we structured our data using Unreal Engine structs, grouping relevant elements like player stats, abilities, and game progression into a single, organised format.
 * * This approach minimises redundancy, simplifies data handling, and ensures that adding new data fields remains straightforward.
