@@ -78,7 +78,33 @@ To make new torch events in future, make a child actor of BP_TorchEventListener.
 
 ![image](https://media.discordapp.net/attachments/842011638440919040/1345096087119073390/image.png?ex=67c34dd9&is=67c1fc59&hm=cfb9bfb3ec1602d1e8b916273d185552fc0dd279f08a6a95d0681800fa9eb68a&=&format=webp&quality=lossless)
 
-There are certain hazards around the game which pose a challenge to the player. These include spikes, falling platforms and kill volumes.
+## Hazards and Environmental Challenges
+In keeping with the game's aesthetic and design philosophy, we have carefully implemented hazards that enhance challenge while maintaining visual and mechanical consistency. These hazards are designed to test player reflexes, timing, and decision-making, ensuring that each level presents meaningful obstacles.
+
+**Spikes (Icicles) – Instant Death Mechanic**
+Spikes in the game take the form of sharp icicles, blending seamlessly with the environment while serving as an immediate threat to the player. If the player comes into contact with spikes, they will instantly die and be sent back to either the start of the level or the last activated checkpoint, depending on their progress.
+
+The placement of these icicles varies:
+
+* Static Icicles – Found in specific areas such as floors, walls, or ceilings, these act as permanent environmental hazards.
+* Moving Icicles – Some spikes are attached to moving platforms, adding an extra layer of difficulty by requiring the player to time their jumps carefully.
+* Falling Icicles – A unique hazard we have experimented with, larger icicles break loose and fall when the player approaches. **These serve two functions:**
+* If the player is caught underneath, they will be instantly killed.
+* However, if timed correctly, they can be used as falling platforms, allowing the player to jump on top before they hit the ground.
+* This mechanic is intended to work alongside the time-slow ability (currently under development), allowing players to strategically navigate falling icicles in high-difficulty sections.
+
+**Kill Volumes – Preventing Infinite Falls**
+To prevent soft-lock scenarios where the player falls indefinitely, Kill Volumes have been implemented. These invisible zones serve as a safeguard against leaving the playable area. If the player misses a platform or falls beyond a designated boundary, they will be reset to the last checkpoint in the same way as a standard death. This ensures smooth gameplay flow while preventing frustration caused by unintended infinite falls.
+
+**Falling Platforms – Level and Obstacle Dynamics**
+Falling platforms play a crucial role in level design and have been tested in two main formats:
+1. Standard Level Dynamic:
+Platforms naturally crumble or collapse a few seconds after the player steps on them.
+These can be used for sequences requiring quick movement or precise jumps.
+2. Obstacle-Based Dynamic:
+These take the form of icicles or rock formations, breaking away as soon as the player touches them.
+Unlike the standard version, these platforms often have intended failure points, requiring the player to find alternate routes or time jumps perfectly.
+By integrating these hazards thoughtfully, we ensure that each obstacle feels intuitive, challenging, and rewarding, while maintaining the game’s winter-themed aesthetic.
 
 # PLAYER ANIMATION
 
