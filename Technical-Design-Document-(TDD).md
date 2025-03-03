@@ -30,6 +30,8 @@ Event Dispatchers are an efficient way for one object to send a signal to many o
 ## COLLISION DETECTION
 There are many cases when we want some behaviour triggered by the player's hitbox entering/exiting a collider. Bad practice is to simply cast the found object in OnCollisionEnter/Exit to BP_ThirdPersonCharacter, which assumes that object will always be the player. It's better to grab a reference to the player's capsule collision on BeginPlay, and directly check the overlapped component == the hitbox.
 
+![image](https://media.discordapp.net/attachments/842011638440919040/1346119802418102312/image.png?ex=67c70742&is=67c5b5c2&hm=c0eead2937a4a9fcc3ec9ffbe32c99a3da5e24508703f697f6f736e521772157&=&format=webp&quality=lossless)
+
 ![image](https://media.discordapp.net/attachments/842011638440919040/1346119744985501760/image.png?ex=67c70734&is=67c5b5b4&hm=6047712996417acc75730b51a4bdb5c1eb8d187d5ad0cabbbd56c720051cc2b8&=&format=webp&quality=lossless)
 
 ![image](https://media.discordapp.net/attachments/842011638440919040/1346119436678991995/image.png?ex=67c706eb&is=67c5b56b&hm=9ee02c80a62a477f3c054d286751b36a30d086606573a2337bfda93b7ccf3fa0&=&format=webp&quality=lossless)
