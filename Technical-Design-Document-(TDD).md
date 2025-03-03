@@ -180,15 +180,18 @@ To ensure persistent game data, we created a custom SaveGame class, leveraging s
 **Data Collection**
 * The GameInstance acts as a session manager, maintaining key gameplay data across level transitions.
 * When a save is triggered, relevant data is pulled from various components and stored within our structured SaveGame object.
+
 **Struct-Based Data Organisation**
 * Instead of saving individual variables directly, we structured our data using Unreal Engine structs, grouping relevant elements like player stats, abilities, and game progression into a single, organised format.
 * This approach minimises redundancy, simplifies data handling, and ensures that adding new data fields remains straightforward.
+
 **Writing to Disk**
 * Once the necessary data is assigned to the SaveGame struct, we use the Save Game to Slot function to store it persistently. This ensures that when the game is reopened, all progress and settings remain intact.
 ## Loading Data:
 **Retrieving Save Data**
 * At launch or level load, we use Load Game from Slot to fetch the stored data from disk.
 The saved struct is then applied back to the GameInstance, repopulating all key variables.
+
 **Applying Data**
 * Rather than manually reassociating each saved variable, we extract the struct data and apply it in bulk.
 * This maintains efficiency and allows for easy modifications without disrupting the core save/load process.
