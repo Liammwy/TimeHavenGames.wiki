@@ -148,8 +148,7 @@ If time allows, an autosave feature complete with Autosave Icon, may be created 
 
 # Camera
 
-WIP
-
+**Spline Camera**
 The new camera system operates by moving along a spline. The spline is simply the path that it follows it moves around. It will be fixed on the location of the player character whilst also maintaining a movement lag making the camera act in a move cinematic way. 
 
 To set up this new camera system you need to 
