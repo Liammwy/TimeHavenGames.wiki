@@ -30,8 +30,6 @@ Event Dispatchers are an efficient way for one object to send a signal to many o
 ## COLLISION DETECTION
 There are many cases when we want some behaviour triggered by the player's hitbox entering/exiting a collider. Bad practice is to simply cast the found object in OnCollisionEnter/Exit to BP_ThirdPersonCharacter, which assumes that object will always be the player. It's better to grab a reference to the player's capsule collision on BeginPlay, and directly check the overlapped component == the hitbox.
 
-![image](https://github.com/user-attachments/assets/cf94c9dc-4837-4ae6-af14-61887a74c47c)
-
 ![image](https://media.discordapp.net/attachments/842011638440919040/1346119744985501760/image.png?ex=67c70734&is=67c5b5b4&hm=6047712996417acc75730b51a4bdb5c1eb8d187d5ad0cabbbd56c720051cc2b8&=&format=webp&quality=lossless)
 
 ![image](https://media.discordapp.net/attachments/842011638440919040/1346119436678991995/image.png?ex=67c706eb&is=67c5b56b&hm=9ee02c80a62a477f3c054d286751b36a30d086606573a2337bfda93b7ccf3fa0&=&format=webp&quality=lossless)
@@ -41,26 +39,25 @@ There are many cases when we want some behaviour triggered by the player's hitbo
 ## LEVEL ELEMENTS SETUP
 * Checkpoints: Respawn points for the player on death. They point the player in the direction shown on the blue arrow (indicated in game) and reset the camera to ensure the user is always shown the correct forwards direction to proceed. This is controlled by the child component FacePlayer.
 
-![image](https://cdn.discordapp.com/attachments/842011638440919040/1345884199487410290/image.png?ex=67c62bd6&is=67c4da56&hm=4c221588a1aafaada2d2fb9b2e20745f24068ac976a0f4977306936697bf4c34&)
-
+![image](https://github.com/user-attachments/assets/cf94c9dc-4837-4ae6-af14-61887a74c47c)
 
 * Land Chunks: Used to build the land geometry for levels. Please use these Blueprints instead of placing Static Mesh actors directly, because this lets us make changes to every chunk instance at once!
 
 Found in: /Content/Blueprints/Level/LandChunks
 
-![image](https://media.discordapp.net/attachments/842011638440919040/1345091134749413407/image.png?ex=67c3493d&is=67c1f7bd&hm=ebe6723cfb25579462a992c4ed5ddd667b6864bab122d079144341da9653f640&=&format=webp&quality=lossless)
+![image](https://github.com/user-attachments/assets/4c4cb068-0826-4d58-ac9f-920f2404bd32)
 
 * Trees: Similar to land chunks above, when placing trees please use the blueprints in /Content/Blueprints/Level/Decorations which are set up with custom collision (so player can't use tree to break level design)
 
-![image](https://media.discordapp.net/attachments/842011638440919040/1345092503761850498/image.png?ex=67c34a83&is=67c1f903&hm=461659022c48cdad0e2e549b8c45e58a3d0a6d9014a3f7a1ab2c18fc43857060&=&format=webp&quality=lossless)
+![image](https://github.com/user-attachments/assets/03aad023-566d-4127-be34-3b6fadad91ba)
 
 * Talking NPCs: Talking Snowmen, Penguins and Signposts all use the same BP, BP_TalkingNPC. Found at /Content/Blueprints/Level/BP_TalkingNPC. Use the Visuals Type Enum field to set its appearance.
 
-![image](https://media.discordapp.net/attachments/842011638440919040/1345093368945971200/image.png?ex=67c34b51&is=67c1f9d1&hm=76a3b8bedac264c5aced3893de13e75d1e3d9b0c42a67a2289be72362861f02e&=&format=webp&quality=lossless)
+![image](https://github.com/user-attachments/assets/ce41c068-0700-486e-b7f2-8757ce67f932)
 
 * Moving Path Objects: Any Actor can be set up to move along a custom set path using the BP_MultiPatrolPath Blueprint in /Content/Blueprints/Level/Spikes/BP_MultiPatrolPath. This uses a spline to send objects either one way (warping back to the start on reaching the end) or 'Ping Pong' (reverse direction when reaching the end) along a path with any number of points. Multiple actors can be assigned to follow the path.
 
-![image](https://media.discordapp.net/attachments/842011638440919040/1345093719921004688/image.png?ex=67c34ba5&is=67c1fa25&hm=45e4eb42c6f2a90be7c9b8b30e2296dc3dafbf46dbd15b557e3f22eeef287753&=&format=webp&quality=lossless)
+![image](https://github.com/user-attachments/assets/5c189727-04d5-4af7-8340-40b511c1b3b0)
 
 * Torches: Torches can be ignited using Fire Breath. They can be rigged so igniting one or several torches together can trigger level events. The torch event logic is split between several BPs for modularity, so new events we make can be built with new BPs without affecting existing assets.
 
@@ -72,11 +69,11 @@ BP_TorchEventListener: Runs the logic for an event triggered by torches.
 
 To set up a torch event in a level, place a BP_TorchEventManager_MultiTorch actor and your desired child of BP_TorchEventListener in the level. Ensure Torch/Event Listener references are set up on the Manager (see below).
 
-![image](https://media.discordapp.net/attachments/842011638440919040/1345095958148419685/image.png?ex=67c34dbb&is=67c1fc3b&hm=43d59098b6da30d3e56241ecc6e83866be99b31538e0b0d3c093acc88d14a907&=&format=webp&quality=lossless)
+![image](https://github.com/user-attachments/assets/86a3570b-a584-474a-b12d-49425d9184ee)
 
 To make new torch events in future, make a child actor of BP_TorchEventListener. Then, override its 'Respond To All Torches Ignited' event (see below).
 
-![image](https://media.discordapp.net/attachments/842011638440919040/1345096087119073390/image.png?ex=67c34dd9&is=67c1fc59&hm=cfb9bfb3ec1602d1e8b916273d185552fc0dd279f08a6a95d0681800fa9eb68a&=&format=webp&quality=lossless)
+![image](https://github.com/user-attachments/assets/5c6b3cf1-75f3-4531-8154-26efee33c22d)
 
 ## Hazards and Environmental Challenges
 In keeping with the game's aesthetic and design philosophy, we have carefully implemented hazards that enhance challenge while maintaining visual and mechanical consistency. These hazards are designed to test player reflexes, timing, and decision-making, ensuring that each level presents meaningful obstacles.
