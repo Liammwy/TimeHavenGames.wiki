@@ -135,13 +135,14 @@ A key area which will require the cross game data integrity, will be the access 
 
 # UI
 **All UI Screens:**
-
 Splash Screen
 Main Menu
 Loading Screen (not currently in use)
 Game screen
 Pause menu
 Settings menu (not currently in use)
+
+You find this within the ThirdPersonCharacter, and can add new ones using the "Create Widget" function.
 
 ## UI GLYPHS
 Glyphs are in-text pictures of input commands, used for player prompts.
