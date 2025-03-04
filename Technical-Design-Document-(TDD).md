@@ -143,9 +143,7 @@ You find this within the ThirdPersonCharacter, and can add new ones using the "C
 
 ## UI GLYPHS
 Glyphs are in-text pictures of input commands, used for player prompts.
-
-<img src="https://media.discordapp.net/attachments/842011638440919040/1345076406744383519/image.png?ex=67c33b85&is=67c1ea05&hm=328afa16c7f41824f25056a5ae366792d9141ba52d123eab189d84b1a8b37bf0&=&format=webp&quality=lossless" width="400">
-
+![image](https://github.com/user-attachments/assets/5524c979-8e7e-4efd-9802-492d182088e0)
 
 To use glyphs within NPC dialogue:
 
@@ -160,6 +158,8 @@ To use glyphs within NPC dialogue:
 " % " = right bumper
 
 " · " = left bumper
+
+We've also decided to save two characters for extra inputs, in case the need for them arises.
 
 " ~ "  (PLACEHOLDER FOR ANOTHER INPUT)
 
