@@ -131,15 +131,16 @@ Utilisation of the main Game Instance will allow for the carry over of informati
 A key area which will require the cross game data integrity, will be the access to the progressive and subsequent levels. Especially through the earlier stages where the access to certain levels is restricted until the player has learnt the necessary skills, or have the necessary achievements in order to complete the level wishing to be accessed.  
 
 # UI
+
+All in game UI is created and setup inside the **ThirdpersonCharacter** blueprint within the function **Create Widgets**. A reference to each UI element is saved in this blueprint. Other UI elements are setup on a situational basis in level blueprint **Begin Play** events. 
+
 **All UI Screens:**
 Splash Screen
 Main Menu
-Loading Screen (not currently in use)
-Game screen
+Fade Transition Screen
+Game HUD
 Pause menu
-Settings menu (not currently in use)
-
-You find this within the ThirdPersonCharacter, and can add new ones using the "Create Widget" function.
+Hat Shop 
 
 ## UI GLYPHS
 Glyphs are in-text pictures of input commands, used for player prompts.
