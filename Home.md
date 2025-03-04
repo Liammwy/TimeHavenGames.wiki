@@ -1,1 +1,1 @@
-Welcome to the TimeHavenGames wiki!
+Welcome to the Enfrosted wiki!
