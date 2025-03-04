@@ -135,12 +135,12 @@ A key area which will require the cross game data integrity, will be the access 
 All in game UI is created and setup inside the **ThirdpersonCharacter** blueprint within the function **Create Widgets**. A reference to each UI element is saved in this blueprint. Other UI elements are setup on a situational basis in level blueprint **Begin Play** events. 
 
 **All UI Screens:**
-Splash Screen
-Main Menu
-Fade Transition Screen
-Game HUD
-Pause menu
-Hat Shop 
+* Splash Screen
+* Main Menu
+* Fade Transition Screen
+* Game HUD
+* Pause menu
+* Hat Shop 
 
 ## UI GLYPHS
 Glyphs are in-text pictures of input commands, used for player prompts.
