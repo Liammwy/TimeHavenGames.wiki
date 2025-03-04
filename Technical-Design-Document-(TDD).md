@@ -143,6 +143,7 @@ You find this within the ThirdPersonCharacter, and can add new ones using the "C
 
 ## UI GLYPHS
 Glyphs are in-text pictures of input commands, used for player prompts.
+
 ![image](https://github.com/user-attachments/assets/5524c979-8e7e-4efd-9802-492d182088e0)
 
 To use glyphs within NPC dialogue:
