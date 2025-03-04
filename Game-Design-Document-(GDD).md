@@ -155,7 +155,6 @@ A simplistic UI style is the aim for the game. With minimal on-screen distractio
 ![image](https://github.com/user-attachments/assets/f330c144-bea9-4a54-937c-b22355ff87d6)
 
 **Rune count:** The number of runes you have collected, along with the total number of runes in the level is permanently displayed in the top left corner. Upon collecting a rune, a little snowball will be thrown by the snowman, and upon exploding the rune number will change.
-![image](https://github.com/user-attachments/assets/9bc49ea7-ae9c-4226-8ae2-0f7b9e76f4fa)
 
 **Death screen:** Upon dying, the screen quickly fades to black and an ice pun is thrown into the screen, allowing a bit of humour from the mistake of the player. The screen then fades back to the game screen.
 ![image](https://github.com/user-attachments/assets/9bc49ea7-ae9c-4226-8ae2-0f7b9e76f4fa)
